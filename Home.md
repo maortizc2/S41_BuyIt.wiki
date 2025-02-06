@@ -1,3 +1,4 @@
+## About Us
 **BuyIt**  is a website where you will find the best shopping mall experience 
 
 ## Team members
