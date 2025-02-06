@@ -22,16 +22,16 @@
 >    ### iv. Retrospective 4  
 
 ## Activities 
-> ### [Team members](https://github.com/maortizc2/BuyIt/wiki#team-members)
-> ### [Product vision board](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)
-> ### [Domain Model](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)
-> ### Elevator Pitch
-> ### High Level Diagram
-> ### UI Kit Activity
+> ### i. [Team members](https://github.com/maortizc2/BuyIt/wiki#team-members)
+> ### ii. [Product vision board](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)
+> ### iii. [Domain Model](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)
+> ### iv. Elevator Pitch
+> ### v. High Level Diagram
+> ### vi. UI Kit Activity
 
 ## Templates
-> ### [For weekly meetings]()
-> ### [For retrospective meetings]()
+> ### i. [For weekly meetings]()
+> ### ii. [For retrospective meetings]()
 
 
 
