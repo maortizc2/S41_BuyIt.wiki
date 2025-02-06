@@ -34,9 +34,8 @@
 - [**Retrospective Template**](#retrospective-template)  
 
 ---
-
-## 📝 Weekly Meeting Template  
-### **Jose Alejandro Jimenez**  
+ Weekly Meeting Template  
+ **Jose Alejandro Jimenez**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -44,7 +43,7 @@
 3. **Are there any obstacles in the way?**  
     *[Answer here]*  
 
-### **Valentina Aguilar**  
+**Valentina Aguilar**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -52,7 +51,7 @@
 3. **Are there any obstacles in the way?**  
     *[Answer here]*  
 
-### **Maria Alejandra Ortiz**  
+ **Maria Alejandra Ortiz**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -62,12 +61,12 @@
 
 ---
 
-## 👀🔙 Retrospective Template  
-### **What should we continue doing (best practices)?**  
+ Retrospective Template  
+ **What should we continue doing (best practices)?**  
 *[Answer here]*  
 
-### **What should we start doing (process improvements)?**  
+ **What should we start doing (process improvements)?**  
 *[Answer here]*  
 
-### **What should we stop doing (process problems and bottlenecks)?**  
+ **What should we stop doing (process problems and bottlenecks)?**  
 *[Answer here]*  
