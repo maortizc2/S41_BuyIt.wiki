@@ -150,5 +150,6 @@ Restricciones de diseño.
 acá el link del video
 
 # 5. Project Management
-[Wiki del proyecto](https://github.com/maortizc2/BuyIt/wiki)
+- [Wiki del proyecto](https://github.com/maortizc2/BuyIt/wiki)
+- [Requirements](https://github.com/maortizc2/BuyIt/wiki/Requirements)
 
