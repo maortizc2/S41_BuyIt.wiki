@@ -161,7 +161,16 @@ US-05- The web application must include a responsive design, ensuring it adapts 
 Requisitos de rendimiento.
 
 ## 3.5. Logical Database Requirements
-Requisitos de la base de datos.
+DB-01: The user can ensure that their information is secure through encryption techniques applied to sensitive data (e.g., passwords and personal data).
+DB-02: The system shall implement role-based access control (RBAC) to ensure that only authorized users can access certain data.
+DB-03: The database shall store user information, including username, email, encrypted password, and user type (consumer, entrepreneur, administrator).
+DB-04: Users shall have the option to delete their accounts.
+DB-05: All database transactions shall be logged to monitor unauthorized access attempts.
+DB-07: Each product registered in the system shall be linked to a brand and contain attributes such as name, price, size, color, and image URL.
+DB-08: The database shall support AI-powered web scraping, periodically updating product information to ensure accuracy.
+DB-09: The system shall integrate with third-party authentication services (e.g., Google OAuth, Facebook Login) without storing passwords in plain text.
+DB-10: The system shall support indexing on frequently queried fields (e.g., product name, price, brand) to improve search performance.
+DB-11: An administrator shall be able to audit entrepreneur accounts and product uploads to prevent fraudulent activity.
 
 ## 3.6. Design Constraints
 Restricciones de diseño.
