@@ -1,28 +1,29 @@
-
 # Table of Contents
 
-- ## [1. Introduction](#-Introduction)
-  - ###  1.1. Purpose
-  - ### 1.2. Scope
-  - ### 1.3. Product Overview
-    - #### 1.3.1. Product Perspective
-    - #### 1.3.2. Product Functions
-    - #### 1.3.3. User Characteristics
-    - #### 1.3.4. Limitations
-  - ### 1.4. Definitions
-- ## 2. References
-- ## 3. Specific Requirements
-  - ### 3.1. External Interfaces
-  - ### 3.2. Functions
-  - ### 3.3. Usability Requirements
-  - ### 3.4. Performance Requirements
-  - ### 3.5. Logical Database Requirements
-  - ###  3.6. Design Constraints
-- ## 4. Video
-- ## [5. Project Management](#Requirements)
+- [1. Introduction](#1-introduction)
+  - [1.1. Purpose](#11-purpose)
+  - [1.2. Scope](#12-scope)
+  - [1.3. Product Overview](#13-product-overview)
+    - [1.3.1. Product Perspective](#131-product-perspective)
+    - [1.3.2. Product Functions](#132-product-functions)
+    - [1.3.3. User Characteristics](#133-user-characteristics)
+    - [1.3.4. Limitations](#134-limitations)
+  - [1.4. Definitions](#14-definitions)
+- [2. References](#2-references)
+- [3. Specific Requirements](#3-specific-requirements)
+  - [3.1. External Interfaces](#31-external-interfaces)
+  - [3.2. Functions](#32-functions)
+  - [3.3. Usability Requirements](#33-usability-requirements)
+  - [3.4. Performance Requirements](#34-performance-requirements)
+  - [3.5. Logical Database Requirements](#35-logical-database-requirements)
+  - [3.6. Design Constraints](#36-design-constraints)
+- [4. Video](#4-video)
+- [5. Project Management](#5-project-management)
+
 -----------------------------------------------------------------------------------------
 
 # 1. Introduction
+
 ## 1.1. Purpose
 The purpose of this Software document is to define the requirements for the development of a website designed to facilitate the comparison of clothing products from various national brands. This software is being developed to address the need for a centralized platform where users can explore, compare, and make informed purchasing decisions across multiple brands, while providing entrepreneurs with a space to advertise their products. The platform will leverage AI-driven web scraping to gather product data and enhance user interaction, simulating a shopping mall experience without payment processing.
 
@@ -122,4 +123,32 @@ GDPR: General Data Protection Regulation.
 UI: User Interface.
 
 UX: User Experience.
+
+# 2. References
+Lista de referencias.
+
+# 3. Specific Requirements
+## 3.1. External Interfaces
+interfaces externas.
+
+## 3.2. Functions
+funciones del sistema.
+
+## 3.3. Usability Requirements
+Requisitos de usabilidad.
+
+## 3.4. Performance Requirements
+Requisitos de rendimiento.
+
+## 3.5. Logical Database Requirements
+Requisitos de la base de datos.
+
+## 3.6. Design Constraints
+Restricciones de diseño.
+
+# 4. Video
+acá el link del video
+
+# 5. Project Management
+[Wiki del proyecto](https://github.com/maortizc2/BuyIt/wiki)
 
