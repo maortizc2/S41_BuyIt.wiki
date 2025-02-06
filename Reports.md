@@ -15,13 +15,13 @@
 - **Weekly 14:** 2025-05-01  
 - **Weekly 15:** 2025-05-08  
 
-## Retrospective  
+## Retrospective Meetings  
 - **Retrospective 1**  
 - **Retrospective 2**  
 - **Retrospective 3**  
 - **Retrospective 4**  
 
-## Activities  
+## Project Activities  
 - [**Team Members**](https://github.com/maortizc2/BuyIt/wiki#team-members)  
 - [**Product Vision Board**](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)  
 - [**Domain Model**](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)  
@@ -29,14 +29,14 @@
 - **High-Level Diagram**  
 - **UI Kit Activity**  
 
-## Templates  
-- [**Weekly Meetings**]()  
-- [**Retrospective Meetings**]()  
+## Document Templates  
+- [**Weekly Meetings Template**](#weekly-meeting-template)  
+- [**Retrospective Template**](#retrospective-template)  
 
 ---
 
-# Templates  
-## Jose Alejandro Jimenez  
+## 📝 Weekly Meeting Template  
+### **Jose Alejandro Jimenez**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -44,7 +44,7 @@
 3. **Are there any obstacles in the way?**  
     *[Answer here]*  
 
-## Valentina Aguilar  
+### **Valentina Aguilar**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -52,7 +52,7 @@
 3. **Are there any obstacles in the way?**  
     *[Answer here]*  
 
-## Maria Alejandra Ortiz  
+### **Maria Alejandra Ortiz**  
 1. **What did you do last week?**  
     *[Answer here]*  
 2. **What are you going to do this week?**  
@@ -62,12 +62,12 @@
 
 ---
 
-# Retrospective  
-## What should we continue doing (best practices)?  
+## 👀🔙 Retrospective Template  
+### **What should we continue doing (best practices)?**  
 *[Answer here]*  
 
-## What should we start doing (process improvements)?  
+### **What should we start doing (process improvements)?**  
 *[Answer here]*  
 
-## What should we stop doing (process problems and bottlenecks)?  
+### **What should we stop doing (process problems and bottlenecks)?**  
 *[Answer here]*  
