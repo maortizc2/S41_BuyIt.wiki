@@ -132,20 +132,29 @@ Lista de referencias.
 interfaces externas.
 
 ## 3.2. Functions
-funciones del sistema.
-FN-01- The web app shall display a variety of products from different stores
-FN-02- Manual vinculation to the website 
-FN_03- Create an user account 
-FN-04- Data storage from brands and users
-FN-04- Click on a product and will redirect to the product brand web
-FN-05- Compare different products from different brands
-FN-06- Web scrapping powered by AI
-FN-07- The website will be able to integrate different brands
-FN-08- The user will be able to save their favorite products
-FN-09- costumer support by AI
-FN-10- organization and filtering by AI
-FN-11- The web shall support user authentication including sing-up functionality 
-FN-12- 
+| **CODE**   | **Functionality**                                      |
+|----------|--------------------------------------------------------|
+| FN-01    | Display a variety of products from different stores.   |
+| FN-02    | Manual vinculación to the website.                     |
+| FN-03    | Create a user account.                                 |
+| FN-04    | Data storage from brands and users.                    |
+| FN-05    | Click on a product and redirect to the product brand web. |
+| FN-06    | Compare different products from different brands.       |
+| FN-07    | Web scraping powered by AI.                            |
+| FN-08    | Integrate different brands.                            |
+| FN-09    | Save favorite products.                                |
+| FN-10    | Customer support by AI.                                |
+| FN-11    | Organization and filtering by AI.                      |
+| FN-12    | User authentication including sign-up functionality.   |
+| FN-13    | Advanced search functionality with AI.                 |
+| FN-14    | Product recommendations based on user behavior.        |
+| FN-15    | Multi-language support.                                |
+| FN-16    | Responsive design for mobile and desktop.              |
+| FN-17    | User reviews and ratings.                              |
+| FN-18    | Give a most similar experience like buying in a shopping mall. |
+| FN-19    | Reporting for entrepreneurs.                           |
+| FN-20    | Website will be interactive and intuitive.             |
+
 
 
 
