@@ -1,3 +1,5 @@
+**BuyIt**  is a website where you will find the best shopping mall experience 
+
 ## Team members
 * Jose alejandro Jimenez
 * Valentina Aguilar
