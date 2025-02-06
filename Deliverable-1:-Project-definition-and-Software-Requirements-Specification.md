@@ -1,5 +1,5 @@
 
-# Table of Contents
+Table of Contents
 
 - [1. Introduction](#-Introduction)
   - 1.1. Purpose
