@@ -132,7 +132,7 @@ Lista de referencias.
 interfaces externas.
 
 ## 3.2. Functions
-| **CODE**   | **Functionality**                                      |
+| **Code**   | **Functionality**                                      |
 |----------|--------------------------------------------------------|
 | FN-01    | Display a variety of products from different stores.   |
 | FN-02    | Manual vinculación to the website.                     |
