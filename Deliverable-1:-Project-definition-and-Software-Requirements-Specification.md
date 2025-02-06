@@ -133,6 +133,21 @@ interfaces externas.
 
 ## 3.2. Functions
 funciones del sistema.
+FN-01- The web app shall display a variety of products from different stores
+FN-02- Manual vinculation to the website 
+FN_03- Create an user account 
+FN-04- Data storage from brands and users
+FN-04- Click on a product and will redirect to the product brand web
+FN-05- Compare different products from different brands
+FN-06- Web scrapping powered by AI
+FN-07- The website will be able to integrate different brands
+FN-08- The user will be able to save their favorite products
+FN-09- costumer support by AI
+FN-10- organization and filtering by AI
+FN-11- The web shall support user authentication including sing-up functionality 
+FN-12- 
+
+
 
 ## 3.3. Usability Requirements
 Requisitos de usabilidad.
