@@ -60,7 +60,6 @@ The interface will include interactive elements such as filters, product compari
 - Hardware Interfaces:
 The software will be compatible with standard web browsers and devices (e.g., PCs, smartphones, tablets).
 
-#Revisar este para estar seguros de que eso es lo que vamos usar
 - Software Interfaces:  
 BuyIt will use Python-based libraries (e.g., Scrapy, BeautifulSoup) for web scraping.
 The backend will be built using a framework such as Django or Node.js, and the frontend will use React.js or Vue.js.
