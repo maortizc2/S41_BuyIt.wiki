@@ -125,17 +125,17 @@ UI: User Interface.
 UX: User Experience.
 
 # 2. References
-> * Web Scraping: Scrapy Documentation (https://docs.scrapy.org/)
+* Web Scraping: Scrapy Documentation (https://docs.scrapy.org/)
 
-> * AI Implementation: TensorFlow & Scikit-learn Documentation
+* AI Implementation: TensorFlow & Scikit-learn Documentation
 
-> * Backend Development: Django (https://docs.djangoproject.com/) / Node.js (https://nodejs.org/)
+* Backend Development: Django (https://docs.djangoproject.com/) / Node.js (https://nodejs.org/)
 
-> * Frontend Development: React (https://react.dev/) / Vue.js (https://vuejs.org/)
+* Frontend Development: React (https://react.dev/) / Vue.js (https://vuejs.org/)
 
-> * Security Standards: OAuth Authentication (https://oauth.net/) / GDPR Compliance (https://gdpr.eu/)
+* Security Standards: OAuth Authentication (https://oauth.net/) / GDPR Compliance (https://gdpr.eu/)
 
-> * HTTPS Encryption: Let’s Encrypt (https://letsencrypt.org/)
+* HTTPS Encryption: Let’s Encrypt (https://letsencrypt.org/)
 
 # 3. Specific Requirements
 ## 3.1. External Interfaces
