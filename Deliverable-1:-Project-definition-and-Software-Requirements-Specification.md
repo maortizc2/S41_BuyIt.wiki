@@ -189,11 +189,14 @@ UX: User Experience.
 
 ## 3.3. Usability Requirements
 
-* US-01: The web application must maintain a consistent visual structure, using a cohesive style and color palette.
-* US-02: The web application must load quickly on any device with a stable internet connection.
-* US-03: The web application must provide clear feedback when actions such as adding or deleting a habit are performed, confirming that the action was successful.
-* US-04: The web application must handle errors effectively, displaying clear and useful error messages.
-* US-05- The web application must include a responsive design, ensuring it adapts well to different screen sizes and devices for a seamless user experience.
+| **Code** | **Requirement** |
+|---------|-------------------------------------------------|
+| UR-01 | The web application must maintain a **consistent visual structure**, using a cohesive style and color palette. |
+| UR-02 | The web application must **load quickly** on any device with a stable internet connection. |
+| UR-03 | The web application must provide **clear feedback** when actions such as adding or deleting a habit are performed, confirming success. |
+| UR-04 | The web application must **handle errors effectively**, displaying clear and useful error messages. |
+| UR-05 | The web application must include a **responsive design**, ensuring adaptation to different screen sizes and devices. |
+
 
 ## 3.4. Performance Requirements
 | **Code** | **Requirement** |
