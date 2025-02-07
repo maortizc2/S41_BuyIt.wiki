@@ -125,27 +125,27 @@ UX: User Experience.
 
 # 2. References
 
-## REF-01: Web Scraping Documentation
+**REF-01: Web Scraping Documentation**
 - **Description**: Documentation for Scrapy, a Python framework for extracting data from websites.
 - **Source**: [Scrapy Documentation](https://docs.scrapy.org/)
 
-## REF-02: AI Implementation
+**REF-02: AI Implementation**
 - **Description**: Documentation for machine learning models used for personalized recommendations.
 - **Source**: TensorFlow & Scikit-learn Documentation
 
-## REF-03: Backend Development
+**REF-03: Backend Development**
 - **Description**: Documentation for web frameworks used in the project.
 - **Source**: [Django](https://docs.djangoproject.com/) / [Node.js](https://nodejs.org/)
 
-## REF-04: Frontend Development
+**REF-04: Frontend Development**
 - **Description**: Documentation for the frontend frameworks used in BuyIt.
 - **Source**: [React](https://react.dev/) / [Vue.js](https://vuejs.org/)
 
-## REF-05: Security Standards
+**REF-05: Security Standards**
 - **Description**: Guidelines for authentication and user data protection.
 - **Source**: [OAuth Authentication](https://oauth.net/) / [GDPR Compliance](https://gdpr.eu/)
 
-## REF-06: HTTPS Encryption
+**REF-06: HTTPS Encryption**
 - **Description**: SSL/TLS encryption for secure communication.
 - **Source**: [Let’s Encrypt](https://letsencrypt.org/)
 
