@@ -125,29 +125,41 @@ UI: User Interface.
 UX: User Experience.
 
 # 2. References
-* Web Scraping: Scrapy Documentation (https://docs.scrapy.org/)
 
-* AI Implementation: TensorFlow & Scikit-learn Documentation
+## REF-01: Web Scraping Documentation
+- **Description**: Documentation for Scrapy, a Python framework for extracting data from websites.
+- **Source**: [Scrapy Documentation](https://docs.scrapy.org/)
 
-* Backend Development: Django (https://docs.djangoproject.com/) / Node.js (https://nodejs.org/)
+## REF-02: AI Implementation
+- **Description**: Documentation for machine learning models used for personalized recommendations.
+- **Source**: TensorFlow & Scikit-learn Documentation
 
-* Frontend Development: React (https://react.dev/) / Vue.js (https://vuejs.org/)
+## REF-03: Backend Development
+- **Description**: Documentation for web frameworks used in the project.
+- **Source**: [Django](https://docs.djangoproject.com/) / [Node.js](https://nodejs.org/)
 
-* Security Standards: OAuth Authentication (https://oauth.net/) / GDPR Compliance (https://gdpr.eu/)
+## REF-04: Frontend Development
+- **Description**: Documentation for the frontend frameworks used in BuyIt.
+- **Source**: [React](https://react.dev/) / [Vue.js](https://vuejs.org/)
 
-* HTTPS Encryption: Let’s Encrypt (https://letsencrypt.org/)
+## REF-05: Security Standards
+- **Description**: Guidelines for authentication and user data protection.
+- **Source**: [OAuth Authentication](https://oauth.net/) / [GDPR Compliance](https://gdpr.eu/)
+
+## REF-06: HTTPS Encryption
+- **Description**: SSL/TLS encryption for secure communication.
+- **Source**: [Let’s Encrypt](https://letsencrypt.org/)
 
 # 3. Specific Requirements
 ## 3.1. External Interfaces
-> BuyIt will interact with multiple external interfaces, including:
 
-* E-commerce Websites APIs: Integration with websites such as Falabella and Dafiti for product data retrieval via AI-driven web scraping.
+| **Code** | **Item**  | **Description** |
+|---------|-----------|----------------------------------|
+| EI-01   | System Interfaces | BuyIt integrates with e-commerce APIs for product data retrieval and authentication. |
+| EI-02   | User Interfaces | A responsive web UI with filters, recommendations, and authentication. |
+| EI-03   | Data Formats | Uses JSON for API data exchange and PostgreSQL/MongoDB for storage. |
+| EI-04   | Security Protocols | Implements HTTPS encryption and OAuth authentication. |
 
-* User Authentication APIs: Implementation of third-party login via Google OAuth and Facebook Login.
-
-* Cloud Hosting Services: Deployment on AWS, Google Cloud, or Vercel for scalability and security.
-
-* Database Management: PostgreSQL or MongoDB for structured and unstructured data storage.
 
 ## 3.2. Functions
 | **Code**   | **Functionality**                                      |
@@ -185,40 +197,39 @@ UX: User Experience.
 * US-05- The web application must include a responsive design, ensuring it adapts well to different screen sizes and devices for a seamless user experience.
 
 ## 3.4. Performance Requirements
-> The platform must meet the following performance criteria:
+| **Code** | **Requirement** |
+|---------|-------------------------------------------------|
+| PR-01 | The homepage should load within **3 seconds** on a stable internet connection. |
+| PR-02 | The system must support at least **500 concurrent users** with minimal latency. |
+| PR-03 | Web scraping operations should **not exceed 5 seconds** per query. |
+| PR-04 | The system should dynamically scale based on traffic demands using cloud-based infrastructure. |
+| PR-05 | The platform should maintain at least **99.5% uptime** during operational hours. |
 
-* Load Time: The homepage should load within 3 seconds on a stable internet connection.
-
-* Concurrent Users: The system must support many concurrent users with minimal latency.
-
-* Data Processing: Web scraping operations should not exceed a processing time of 5 seconds per query.
-
-* Scalability: The system should scale dynamically based on traffic demands.
 
 ## 3.5. Logical Database Requirements
-* DB-01: The user can ensure that their information is secure through encryption techniques applied to sensitive data (e.g., passwords and personal data).
-* DB-02: The system shall implement role-based access control (RBAC) to ensure that only authorized users can access certain data.
-* DB-03: The database shall store user information, including username, email, encrypted password, and user type (consumer, entrepreneur, administrator).
-* DB-04: Users shall have the option to delete their accounts.
-* DB-05: All database transactions shall be logged to monitor unauthorized access attempts.
-* DB-07: Each product registered in the system shall be linked to a brand and contain attributes such as name, price, size, color, and image URL.
-* DB-08: The database shall support AI-powered web scraping, periodically updating product information to ensure accuracy.
-* DB-09: The system shall integrate with third-party authentication services (e.g., Google OAuth, Facebook Login) without storing passwords in plain text.
-* DB-10: The system shall support indexing on frequently queried fields (e.g., product name, price, brand) to improve search performance.
-* DB-11: An administrator shall be able to audit entrepreneur accounts and product uploads to prevent fraudulent activity.
+
+| **Code** | **Requirement** |
+|---------|-------------------------------------------------|
+| DB-01 | All sensitive data, including passwords and personal details, must be encrypted. |
+| DB-02 | Implement **role-based access control (RBAC)** to restrict unauthorized access. |
+| DB-03 | Store user data (username, email, encrypted password, role) securely. |
+| DB-04 | Users must have the option to **delete their accounts** permanently. |
+| DB-05 | Log **all database transactions** to monitor unauthorized access attempts. |
+| DB-06 | Each product entry must be linked to a **brand** and contain attributes (name, price, size, etc.). |
+| DB-07 | The database must support **AI-powered web scraping** to update product listings dynamically. |
+| DB-08 | Integrate **third-party authentication** without storing plain-text passwords. |
+| DB-09 | Implement indexing on frequently queried fields (e.g., product name, brand) to improve search performance. |
+| DB-10 | Administrators should have **audit capabilities** to monitor entrepreneur accounts. |
 
 ## 3.6. Design Constraints
-> BuyIt must adhere to the following design constraints:
 
-* Mobile Responsiveness: The initial focus is on desktop users, but future iterations must support mobile devices.
-
-* Security & Compliance: Must follow GDPR guidelines for user data handling.
-
-* Limited AI Scope: AI will be utilized only for data scraping and personalized recommendations, without advanced ML-driven decision-making.
-
-* Budget Constraints: The project must operate within a minimal budget for hosting and API usage during development.
-
-* User-Friendly UI: The interface must prioritize ease of use over complex graphical elements.
+| **Code** | **Constraint** |
+|---------|-------------------------------------------------|
+| DC-01 | Initial focus on desktop design, with future support for mobile devices. |
+| DC-02 | Must comply with **GDPR** guidelines for user data handling. |
+| DC-03 | AI is limited to **data scraping and personalized recommendations**, avoiding complex ML decision-making. |
+| DC-04 | The project must operate within a **minimal budget** for hosting and API usage. |
+| DC-05 | Prioritize **ease of use** over excessive graphical elements. |
 
 # 4. Video
 acá el link del video
