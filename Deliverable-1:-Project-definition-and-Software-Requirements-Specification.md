@@ -125,11 +125,29 @@ UI: User Interface.
 UX: User Experience.
 
 # 2. References
-Lista de referencias.
+> * Web Scraping: Scrapy Documentation (https://docs.scrapy.org/)
+
+> * AI Implementation: TensorFlow & Scikit-learn Documentation
+
+> * Backend Development: Django (https://docs.djangoproject.com/) / Node.js (https://nodejs.org/)
+
+> * Frontend Development: React (https://react.dev/) / Vue.js (https://vuejs.org/)
+
+> * Security Standards: OAuth Authentication (https://oauth.net/) / GDPR Compliance (https://gdpr.eu/)
+
+> * HTTPS Encryption: Let’s Encrypt (https://letsencrypt.org/)
 
 # 3. Specific Requirements
 ## 3.1. External Interfaces
-interfaces externas.
+> BuyIt will interact with multiple external interfaces, including:
+
+* E-commerce Websites APIs: Integration with websites such as Falabella and Dafiti for product data retrieval via AI-driven web scraping.
+
+* User Authentication APIs: Implementation of third-party login via Google OAuth and Facebook Login.
+
+* Cloud Hosting Services: Deployment on AWS, Google Cloud, or Vercel for scalability and security.
+
+* Database Management: PostgreSQL or MongoDB for structured and unstructured data storage.
 
 ## 3.2. Functions
 | **Code**   | **Functionality**                                      |
@@ -167,7 +185,15 @@ US-04: The web application must handle errors effectively, displaying clear and 
 US-05- The web application must include a responsive design, ensuring it adapts well to different screen sizes and devices for a seamless user experience.
 
 ## 3.4. Performance Requirements
-Requisitos de rendimiento.
+> The platform must meet the following performance criteria:
+
+* Load Time: The homepage should load within 3 seconds on a stable internet connection.
+
+* Concurrent Users: The system must support many concurrent users with minimal latency.
+
+* Data Processing: Web scraping operations should not exceed a processing time of 5 seconds per query.
+
+* Scalability: The system should scale dynamically based on traffic demands.
 
 ## 3.5. Logical Database Requirements
 * DB-01: The user can ensure that their information is secure through encryption techniques applied to sensitive data (e.g., passwords and personal data).
@@ -182,7 +208,17 @@ Requisitos de rendimiento.
 * DB-11: An administrator shall be able to audit entrepreneur accounts and product uploads to prevent fraudulent activity.
 
 ## 3.6. Design Constraints
-Restricciones de diseño.
+> BuyIt must adhere to the following design constraints:
+
+* Mobile Responsiveness: The initial focus is on desktop users, but future iterations must support mobile devices.
+
+* Security & Compliance: Must follow GDPR guidelines for user data handling.
+
+* Limited AI Scope: AI will be utilized only for data scraping and personalized recommendations, without advanced ML-driven decision-making.
+
+* Budget Constraints: The project must operate within a minimal budget for hosting and API usage during development.
+
+* User-Friendly UI: The interface must prioritize ease of use over complex graphical elements.
 
 # 4. Video
 acá el link del video
