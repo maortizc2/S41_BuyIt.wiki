@@ -1,1 +1,1 @@
-aqui ira en domain model 
+![Domain Model](https://imgur.com/a/r1ouskS)
