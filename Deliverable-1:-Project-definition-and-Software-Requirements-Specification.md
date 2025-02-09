@@ -234,7 +234,7 @@ UX: User Experience.
 | DC-05 | Prioritize **ease of use** over excessive graphical elements. |
 
 # 4. Video
-acá el link del video
+[Introduction to BuyIt](https://youtu.be/1DWjTeLKasM?si=SqTHAeE-hWHr_WfS)
 
 # 5. Project Management
 - [Wiki del proyecto](https://github.com/maortizc2/BuyIt/wiki)
