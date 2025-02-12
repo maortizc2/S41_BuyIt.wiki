@@ -171,7 +171,7 @@ UX: User Experience.
 | FR-06    | The Webpage must provide web scraping powered by AI. |
 | FR-07    | In case the user want a custumer support the webpage should create a chat with AI to help the user.  |
 | FR-08    | The web application must have a data base for products and users to have a better comparison.  |
-| FR-09    | If the user want to create an account shall be authenticated with a phone number. |
+| FR-09    | The system must integrate APIs for data scrapping. |
 | FR-10    | If the user want to save favorite products in this webpage the system shall provide the user the possibility to do it.
 | FR-11    | If the user search for a specific product the system should display detail information for this product |
 | FR-12    | If the user is using the webpage the system should be interactive and intuitive. |
@@ -181,7 +181,7 @@ UX: User Experience.
 | FR-16    | The webpage shall be able to use in mobile and desktop. |
 | FR-17    | If the user want to write a review the system should be provide the ability to review and rating the product.|
 | FR-18    | After user click on a product the system should redirect the user to the product brand web.  |
-| FR-19    | The system must integrate APIs for data scrapping. |
+| FR-19    | If the user want to create an account shall be authenticated with a phone number.|
 | FR-20    | After the user closes the webpage when there is an account open the system should maintain the account open |
 
 
