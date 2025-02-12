@@ -163,26 +163,26 @@ UX: User Experience.
 ## 3.2. Functions
 | **Code**   | **Functionality**                                      |
 |----------|--------------------------------------------------------|
-| FR-01    | While the user is using the webpage the system must display the products from diferents stores.   |
-| FR-02    | If the user is using the webpage the system should be interactive and intituve. |
-| FR-03    | In case the user want to have an account the system should provide the hability to create one. |
-| FR-04    |  The Webpage must provide web scraping powered by AI.|
-| FR-05    | After user click on a product the system should redirect the user to the product brand web. |
-| FR-06    | In case the user want a product the system should compare this product with similar products from different brands . |
-| FR-07    |The webpage should give a most similar experience like buying in a shopping mall.  |
-| FR-08    | The system must integrate different brands.                            |
-| FR-09    | If the user want to save favorite products in this webpage the system shall provide the user th possibility to do it.|
-| FR-10    | In case the user want a custumer support the webpage should create a chat with AI to help the user. |
-| FR-11    | After searching a product the webpage must organize and filter the results with AI. |
-| FR-12    | If the user want to create an account shall be authenticated with a phone number. |
-| FR-13    | If the user want to search the system could provide and advanced search functionality with AI. |
+| FR-01    | In case the user want to have an account the system should provide the hability to create one.  |
+| FR-02    | If the user is an entrepreneur the system should provide the ability to upload a register product information. |
+| FR-03    | While the user is using the webpage the system must display the products from diferents stores. |
+| FR-04    | In case the user want a product the system should compare this product with similar products from different brands. |
+| FR-05    | If the user want to search the system could provide an advanced search functionality with AI. |
+| FR-06    | The Webpage must provide web scraping powered by AI. |
+| FR-07    | In case the user want a custumer support the webpage should create a chat with AI to help the user.  |
+| FR-08    | The web application must have a data base for products and users to have a better comparison.  |
+| FR-09    | If the user want to create an account shall be authenticated with a phone number. |
+| FR-10    | If the user want to save favorite products in this webpage the system shall provide the user the possibility to do it.
+| FR-11    | If the user search for a specific product the system should display detail information for this product |
+| FR-12    | If the user is using the webpage the system should be interactive and intuitive. |
+| FR-13    | The webpage should give a most similar experience like buying in a shopping mall. |
 | FR-14    | The webpage should provide a product recommendation based on the user favorite products.|
 | FR-15    | The webpage should provide a multi-language support.   |
-| FR-16    | The webpage shall be able for mobile and desktop.              |
+| FR-16    | The webpage shall be able to use in mobile and desktop. |
 | FR-17    | If the user want to write a review the system should be provide the ability to review and rating the product.|
-| FR-18    | The web application must have a data estorage from brands and users. |
-| FR-19    | If the user is a entrepreneur the system could report them for the views of their products.|
-| FR-20    | If the user enters to the webpage the sistem will create a manual vinculacion. |
+| FR-18    | After user click on a product the system should redirect the user to the product brand web.  |
+| FR-19    | The system must integrate APIs for data scrapping. |
+| FR-20    | After the user closes the webpage when there is an account open the system should maintain the account open |
 
 
 
