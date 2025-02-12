@@ -25,7 +25,7 @@
 - [**Team Members**](https://github.com/maortizc2/BuyIt/wiki#team-members)  
 - [**Product Vision Board**](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)  
 - [**Domain Model**](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)  
-- **Elevator Pitch**  
+- [**Elevator Pitch**](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
 - **High-Level Diagram**  
 - **UI Kit Activity**  
 
