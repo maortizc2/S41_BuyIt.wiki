@@ -20,4 +20,4 @@
 17. **User Reviews**: Allow users to leave reviews for products.
 18. **Redirect**: The webpage will redirect the user to the buying page of the product.
 19. **Autentication Profile**:The webpage will autenticated accounts by a phone number.
-20. **Save Account*: After closed the page, the account is going to be save and always open.
+20. **Save Account**: After closed the page, the account is going to be save and always open.
