@@ -163,26 +163,26 @@ UX: User Experience.
 ## 3.2. Functions
 | **Code**   | **Functionality**                                      |
 |----------|--------------------------------------------------------|
-| FN-01    | Display a variety of products from different stores.   |
-| FN-02    | Manual vinculación to the website.                     |
-| FN-03    | Create a user account.                                 |
-| FN-04    | Data storage from brands and users.                    |
-| FN-05    | Click on a product and redirect to the product brand web. |
-| FN-06    | Compare different products from different brands.       |
-| FN-07    | Web scraping powered by AI.                            |
-| FN-08    | Integrate different brands.                            |
-| FN-09    | Save favorite products.                                |
-| FN-10    | Customer support by AI.                                |
-| FN-11    | Organization and filtering by AI.                      |
-| FN-12    | User authentication including sign-up functionality.   |
-| FN-13    | Advanced search functionality with AI.                 |
-| FN-14    | Product recommendations based on user behavior.        |
-| FN-15    | Multi-language support.                                |
-| FN-16    | Responsive design for mobile and desktop.              |
-| FN-17    | User reviews and ratings.                              |
-| FN-18    | Give a most similar experience like buying in a shopping mall. |
-| FN-19    | Reporting for entrepreneurs.                           |
-| FN-20    | Website will be interactive and intuitive.             |
+| FR-01    | While the user is using the webpage the system must display the products from diferents stores.   |
+| FR-02    | If the user is using the webpage the system should be interactive and intituve. |
+| FR-03    | In case the user want to have an account the system should provide the hability to create one. |
+| FR-04    |  The Webpage must provide web scraping powered by AI.|
+| FR-05    | After user click on a product the system should redirect the user to the product brand web. |
+| FR-06    | In case the user want a product the system should compare this product with similar products from different brands . |
+| FR-07    |The webpage should give a most similar experience like buying in a shopping mall.  |
+| FR-08    | The system must integrate different brands.                            |
+| FR-09    | If the user want to save favorite products in this webpage the system shall provide the user th possibility to do it.|
+| FR-10    | In case the user want a custumer support the webpage should create a chat with AI to help the user. |
+| FR-11    | After searching a product the webpage must organize and filter the results with AI. |
+| FR-12    | If the user want to create an account shall be authenticated with a phone number. |
+| FR-13    | If the user want to search the system could provide and advanced search functionality with AI. |
+| FR-14    | The webpage should provide a product recommendation based on the user favorite products.|
+| FR-15    | The webpage should provide a multi-language support.   |
+| FR-16    | The webpage shall be able for mobile and desktop.              |
+| FR-17    | If the user want to write a review the system should be provide the ability to review and rating the product.|
+| FR-18    | The web application must have a data estorage from brands and users. |
+| FR-19    | If the user is a entrepreneur the system could report them for the views of their products.|
+| FR-20    | If the user enters to the webpage the sistem will create a manual vinculacion. |
 
 
 
@@ -212,16 +212,16 @@ UX: User Experience.
 
 | **Code** | **Requirement** |
 |---------|-------------------------------------------------|
-| DB-01 | All sensitive data, including passwords and personal details, must be encrypted. |
-| DB-02 | Implement **role-based access control (RBAC)** to restrict unauthorized access. |
-| DB-03 | Store user data (username, email, encrypted password, role) securely. |
-| DB-04 | Users must have the option to **delete their accounts** permanently. |
-| DB-05 | Log **all database transactions** to monitor unauthorized access attempts. |
-| DB-06 | Each product entry must be linked to a **brand** and contain attributes (name, price, size, etc.). |
-| DB-07 | The database must support **AI-powered web scraping** to update product listings dynamically. |
-| DB-08 | Integrate **third-party authentication** without storing plain-text passwords. |
-| DB-09 | Implement indexing on frequently queried fields (e.g., product name, brand) to improve search performance. |
-| DB-10 | Administrators should have **audit capabilities** to monitor entrepreneur accounts. |
+| DR-01 | All sensitive data, including passwords and personal details, must be encrypted. |
+| DR-02 | Implement **role-based access control (RBAC)** to restrict unauthorized access. |
+| DR-03 | Store user data (username, email, encrypted password, role) securely. |
+| DR-04 | Users must have the option to **delete their accounts** permanently. |
+| DR-05 | Log **all database transactions** to monitor unauthorized access attempts. |
+| DR-06 | Each product entry must be linked to a **brand** and contain attributes (name, price, size, etc.). |
+| DR-07 | The database must support **AI-powered web scraping** to update product listings dynamically. |
+| DR-08 | Integrate **third-party authentication** without storing plain-text passwords. |
+| DR-09 | Implement indexing on frequently queried fields (e.g., product name, brand) to improve search performance. |
+| DR-10 | Administrators should have **audit capabilities** to monitor entrepreneur accounts. |
 
 ## 3.6. Design Constraints
 
