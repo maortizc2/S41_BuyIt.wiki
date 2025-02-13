@@ -26,7 +26,7 @@
 - [**Product Vision Board**](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)  
 - [**Domain Model**](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)  
 - [**Elevator Pitch**](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
-- **High-Level Diagram**  
+- [**High-Level Diagram**](https://github.com/maortizc2/BuyIt/wiki/High%E2%80%90Level-Diagram)
 - **UI Kit Activity**  
 
 ## Document Templates  
