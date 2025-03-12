@@ -76,7 +76,7 @@
 ---
 
 ## 📝 **Weekly Report 1 - 30/01/2025**  
-🔗 **[Back to Index](#weekly-meetingss)**  
+🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**
 **What did you do last week?**
