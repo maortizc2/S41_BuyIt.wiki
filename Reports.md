@@ -454,3 +454,36 @@
 
 ---
 
+---
+---
+# Sprint Retrospectives
+
+Here are the four Sprint Retrospectives distributed strategically based on the progress reflected in the Weekly Reports:
+
+1. **Sprint Retrospective 1** (Week 4 - Initial phase of the project)  
+2. **Sprint Retrospective 2** (Week 8 - Mid-development)  
+3. **Sprint Retrospective 3** (Week 12 - MVP in final testing)  
+4. **Sprint Retrospective 4** (Week 15 - Project completion)  
+
+---
+
+## Sprint Retrospective 1 (Week 4 - 20/02/2025)
+[Back to Index](#retrospective-meetings)  
+
+### What should we continue doing (best practices)?  
+- Keeping the focus on research before implementation.  
+- Comparing different technologies before committing to one.  
+- Prioritizing design consistency from the start.  
+
+### What should we start doing (process improvements)?  
+- Establish a clearer division of responsibilities to avoid overlapping tasks.  
+- Set up weekly progress check-ins to ensure alignment.  
+- Begin prototyping simple UI components to visualize user experience early.  
+
+### What should we stop doing (process problems and bottlenecks)?  
+- Spending too much time on theoretical comparisons without moving forward.  
+- Overcomplicating the initial design before testing feasibility.  
+- Delaying UI/UX considerations until later stages.  
+
+---
+
