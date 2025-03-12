@@ -34,6 +34,7 @@
 ## 3. Repository
 
 ### 3.1. GitHub Repository
+[BuyIt Repository](https://github.com/maortizc2/BuyIt/)
 
 ### 3.2. Requirements File (`requirements.txt`)
 
