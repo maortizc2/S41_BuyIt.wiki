@@ -70,3 +70,166 @@
 
  **What should we stop doing (process problems and bottlenecks)?**  
 *[Answer here]*  
+
+---
+
+# 📝 Weekly Report 1 - 30/01/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Researched existing platforms that offer product comparison features.
+- Studied how e-commerce platforms structure their product databases.
+- Explored the concept of AI-driven web scraping for future implementation.
+
+### **What are you going to do this week?**
+- Analyze the pros and cons of different approaches for product data extraction.
+- Investigate how other websites handle real-time updates for product listings.
+- Continue learning about database optimization techniques.
+
+### **Are there any obstacles in the way?**
+- Uncertainty about the best approach to integrate external data.
+- Need more clarity on how AI could enhance the shopping experience.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Observed the design patterns of major e-commerce websites.
+- Studied the importance of accessibility and user experience in web design.
+- Analyzed how different platforms present product information.
+
+### **What are you going to do this week?**
+- Compare various UI/UX strategies used in online shopping platforms.
+- Research the best ways to display product comparisons efficiently.
+- Evaluate which design approaches could be adapted to our project.
+
+### **Are there any obstacles in the way?**
+- The challenge of balancing aesthetics with functionality.
+- Ensuring the design remains flexible for future adjustments.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Investigated how different platforms handle user registration and authentication.
+- Analyzed business models that support small vendors in e-commerce.
+- Studied legal implications of handling product listings and user data.
+
+### **What are you going to do this week?**
+- Evaluate different authentication methods for users and entrepreneurs.
+- Research potential challenges in managing vendor accounts.
+- Compare the terms and conditions of similar platforms to define our structure.
+
+### **Are there any obstacles in the way?**
+- Need to ensure that authentication is both secure and user-friendly.
+- Lack of clarity on how to verify business authenticity effectively.
+
+---
+
+```md
+# 📝 Weekly Report 2 - 06/02/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Compared different database management systems for scalability and efficiency.
+- Researched common data structures used in e-commerce platforms.
+- Studied case studies of AI-driven recommendation engines.
+
+### **What are you going to do this week?**
+- Investigate how to structure our database to optimize search performance.
+- Continue learning about AI applications in online shopping.
+- Compare real-world implementations of product recommendation systems.
+
+### **Are there any obstacles in the way?**
+- Determining the most effective AI model without overcomplicating the project.
+- Ensuring the database can handle large product datasets efficiently.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Observed how e-commerce sites categorize and filter products.
+- Studied how user engagement can be improved through UI elements.
+- Researched the role of minimalism in web design.
+
+### **What are you going to do this week?**
+- Compare different navigation structures for an intuitive user experience.
+- Research best practices for designing filtering and sorting systems.
+- Analyze the impact of different UI components on conversion rates.
+
+### **Are there any obstacles in the way?**
+- Ensuring that UI decisions align with the project’s technical constraints.
+- Finding a balance between functionality and aesthetics.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Investigated the best practices for user onboarding in e-commerce.
+- Analyzed security risks related to user authentication and product uploads.
+- Compared different approaches for handling customer reviews and ratings.
+
+### **What are you going to do this week?**
+- Continue researching secure authentication flows.
+- Compare how different platforms manage customer feedback.
+- Explore strategies to prevent fraudulent product listings.
+
+### **Are there any obstacles in the way?**
+- Need to determine a verification process for vendor accounts.
+- Ensuring compliance with data protection laws.
+
+---
+
+```md
+# 📝 Weekly Report 3 - 13/02/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Studied the performance impact of different data storage techniques.
+- Researched how recommendation algorithms enhance user engagement.
+- Compared existing solutions for e-commerce data management.
+
+### **What are you going to do this week?**
+- Explore techniques for optimizing database queries.
+- Investigate search algorithms that could be implemented in the future.
+- Analyze the feasibility of AI-driven personalization in product recommendations.
+
+### **Are there any obstacles in the way?**
+- The need for extensive datasets to properly test AI recommendations.
+- Uncertainty about the computational cost of real-time search functions.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Analyzed how e-commerce platforms structure product detail pages.
+- Researched the psychology behind product display and user attention.
+- Compared different UI approaches for enhancing product discoverability.
+
+### **What are you going to do this week?**
+- Investigate layout strategies for a visually appealing shopping experience.
+- Compare carousel-based vs grid-based product displays.
+- Research the impact of call-to-action buttons on user behavior.
+
+### **Are there any obstacles in the way?**
+- Ensuring the UI remains flexible as the project evolves.
+- Balancing information density with clean design.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Researched the impact of user-generated content on e-commerce credibility.
+- Studied best practices for moderating product reviews and ratings.
+- Compared how different platforms prevent spam and misleading reviews.
+
+### **What are you going to do this week?**
+- Investigate the effectiveness of user verification in preventing fake reviews.
+- Explore the role of AI in automated review moderation.
+- Define guidelines for acceptable product descriptions and imagery.
+
+### **Are there any obstacles in the way?**
+- Ensuring that review moderation does not compromise user engagement.
+- Finding an efficient method to filter out low-quality product listings.
+
+---
