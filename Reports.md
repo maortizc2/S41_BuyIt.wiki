@@ -72,10 +72,10 @@
 *[Answer here]*  
 
 ---
-# 📅 **Weekly Reports**  
+# **Weekly Reports**  
 ---
 
-## 📝 **Weekly Report 1 - 30/01/2025**  
+## **Weekly Report 1 - 30/01/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**
@@ -130,7 +130,7 @@
 ---
 
 
-## 📝 **Weekly Report 2 - 06/02/2025**  
+## **Weekly Report 2 - 06/02/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
@@ -184,7 +184,7 @@
 
 ---
 
-# 📝 **Weekly Report 3 - 13/02/2025**  
+# **Weekly Report 3 - 13/02/2025**  
 🔗 **[Back to Index](#weekly-meetings)**   
 
 ### **Jose Alejandro Jimenez**  
@@ -238,7 +238,7 @@
 
 ---
 
-# 📝 **Weekly Report 4 - 20/02/2025**  
+# **Weekly Report 4 - 20/02/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
@@ -292,7 +292,7 @@
 
 ---
 
-# 📝 **Weekly Report 5 - 27/02/2025**  
+# **Weekly Report 5 - 27/02/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
@@ -346,7 +346,7 @@
 
 ---
 
-# 📝 **Weekly Report 6 - 06/03/2025**  
+# **Weekly Report 6 - 06/03/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
@@ -400,7 +400,7 @@
 
 ---
 
-# 📝 **Weekly Report 7 - 13/03/2025**  
+# **Weekly Report 7 - 13/03/2025**  
 🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
