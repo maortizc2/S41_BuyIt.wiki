@@ -131,7 +131,7 @@
 
 
 ## 📝 **Weekly Report 2 - 06/02/2025**  
-🔗 **[Back to Index](#buyit---weekly--retrospective-meetings)**  
+🔗 **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -185,7 +185,7 @@
 ---
 
 # 📝 **Weekly Report 3 - 13/02/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+🔗 **[Back to Index](#weekly-meetings)**   
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
