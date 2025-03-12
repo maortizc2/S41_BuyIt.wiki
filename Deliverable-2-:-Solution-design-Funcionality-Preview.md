@@ -12,7 +12,7 @@
 5. [Project Management](#5-project-management)  
    - [Weekly Meetings](#51-weekly-meetings)  
    - [Sprint Retrospective](#52-sprint-retrospective)  
-   - [Wiki Documentation](#53-wiki-documentation)  
+   - [Class Assignments](#53-class-assignments)
    - [Requirements & Task Tracking](#54-requirements--task-tracking)  
 
 ---
@@ -34,6 +34,7 @@
 ## 3. Repository
 
 ### 3.1. GitHub Repository
+![image](https://github.com/user-attachments/assets/a18d38d1-bcec-43f2-ae85-e1866a958007)
 [BuyIt Repository](https://github.com/maortizc2/BuyIt/)
 
 ### 3.2. Requirements File (`requirements.txt`)
@@ -52,9 +53,15 @@
 ## 5. Project Management
 
 ### 5.1. Weekly Meetings
+![image](https://github.com/user-attachments/assets/ad230f51-c5f0-4329-97b7-2b968c418d48)
+[Weekly Meetings Reports](https://github.com/maortizc2/BuyIt/wiki/Reports#weekly-reports)
 
 ### 5.2. Sprint Retrospective
+![image](https://github.com/user-attachments/assets/4be6e733-43bb-40f6-9342-23c3f67daa80)
+[Sprint Retrospective](https://github.com/maortizc2/BuyIt/wiki/Reports#sprint-retrospectives)
 
-### 5.3. Wiki Documentation
+### 5.3. Class Assignments
 
 ### 5.4. Requirements & Task Tracking
+![image](https://github.com/user-attachments/assets/77f6cf55-53c2-4437-abd7-dd6aef6309b2)
+[Backlog with the requirements and task tracking](https://github.com/users/maortizc2/projects/2/views/1)
