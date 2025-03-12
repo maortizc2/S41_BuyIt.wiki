@@ -35,6 +35,8 @@
 
 ### 3.1. GitHub Repository
 ![image](https://github.com/user-attachments/assets/a18d38d1-bcec-43f2-ae85-e1866a958007)
+![image](https://github.com/user-attachments/assets/5cdd4e64-0e48-4fec-b937-8f4e3ac92a33)
+![image](https://github.com/user-attachments/assets/dea5bffe-a0fb-4ce2-88bf-7cb33da4a295)
 [BuyIt Repository](https://github.com/maortizc2/BuyIt/)
 
 ### 3.2. Requirements File (`requirements.txt`)
