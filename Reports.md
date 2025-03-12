@@ -233,3 +233,164 @@
 - Finding an efficient method to filter out low-quality product listings.
 
 ---
+
+# 📝 Weekly Report 4 - 20/02/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Investigated how different search algorithms are applied in e-commerce.
+- Analyzed how AI-driven recommendations are integrated in online stores.
+- Evaluated strategies for efficient database indexing.
+
+### **What are you going to do this week?**
+- Begin experimenting with basic database queries to test performance.
+- Continue studying product filtering and sorting mechanisms.
+- Compare different approaches to user authentication in online shopping.
+
+### **Are there any obstacles in the way?**
+- Need to determine the balance between real-time search and database efficiency.
+- Limited datasets for testing AI-driven personalization.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Researched color psychology in e-commerce design.
+- Analyzed how different websites structure their homepage layout.
+- Compared strategies for improving mobile responsiveness.
+
+### **What are you going to do this week?**
+- Start working on a very basic HTML structure for the homepage.
+- Continue analyzing design trends in successful e-commerce platforms.
+- Research the impact of animations and transitions on user engagement.
+
+### **Are there any obstacles in the way?**
+- Ensuring that early design work remains flexible for future changes.
+- Finding the right balance between aesthetics and simplicity.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Researched legal considerations for user-generated content.
+- Analyzed security concerns related to handling user authentication.
+- Studied different platforms’ approaches to fraud prevention.
+
+### **What are you going to do this week?**
+- Define a basic framework for user registration without implementation.
+- Continue analyzing security measures for protecting user data.
+- Research best practices for handling disputes in e-commerce.
+
+### **Are there any obstacles in the way?**
+- Need to ensure that user registration remains simple while meeting security standards.
+- Uncertainty on how to validate business authenticity in entrepreneur accounts.
+
+---
+
+
+# 📝 Weekly Report 5 - 27/02/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Experimented with basic SQL queries for product storage and retrieval.
+- Researched AI-driven recommendations but did not implement anything yet.
+- Analyzed performance optimization techniques for handling product catalogs.
+
+### **What are you going to do this week?**
+- Continue testing different search and filter logic for product queries.
+- Look into integrating product data dynamically into the database.
+- Study potential API options for future marketplace integration.
+
+### **Are there any obstacles in the way?**
+- Need more data to properly test query efficiency.
+- Ensuring database scalability as product volume increases.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Created an initial, simple HTML structure for the homepage (not finalized).
+- Researched UI component libraries that could be useful for styling.
+- Analyzed how different layouts affect user engagement.
+
+### **What are you going to do this week?**
+- Improve the homepage structure with basic CSS.
+- Continue analyzing interactive elements to enhance user experience.
+- Experiment with different typography and color schemes.
+
+### **Are there any obstacles in the way?**
+- Need to align early UI work with the technical backend capabilities.
+- Balancing simplicity with an engaging design.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Finalized the basic structure for user registration requirements.
+- Researched how e-commerce platforms handle account recovery.
+- Analyzed risk factors for fraudulent registrations.
+
+### **What are you going to do this week?**
+- Investigate ways to simplify user authentication without compromising security.
+- Research encryption methods for user passwords.
+- Study how different platforms structure their user roles and permissions.
+
+### **Are there any obstacles in the way?**
+- Need to ensure compliance with security best practices.
+- Finding a balance between ease of access and data protection.
+
+---
+
+
+# 📝 Weekly Report 6 - 06/03/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Started testing basic product insertion into the database.
+- Researched the technical limitations of product comparison algorithms.
+- Explored different approaches to caching for faster data retrieval.
+
+### **What are you going to do this week?**
+- Begin defining how product comparison logic could be structured.
+- Investigate how real-time updates could be implemented in the future.
+- Continue refining database queries for performance.
+
+### **Are there any obstacles in the way?**
+- Need more real-world data to validate early database tests.
+- Ensuring query optimization without overcomplicating the structure.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Improved the homepage styling with basic CSS.
+- Researched responsive design techniques for better mobile adaptation.
+- Compared different UI structures to enhance usability.
+
+### **What are you going to do this week?**
+- Work on refining the homepage layout to ensure clarity.
+- Experiment with interactive elements for product browsing.
+- Continue testing color schemes and font choices.
+
+### **Are there any obstacles in the way?**
+- Ensuring that design decisions align with backend development.
+- Finding the right balance between visuals and performance.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Explored additional security measures for user authentication.
+- Researched different approaches to implementing account verification.
+- Studied how competitor platforms manage password recovery.
+
+### **What are you going to do this week?**
+- Define a basic structure for user authentication (without coding yet).
+- Continue researching fraud prevention methods.
+- Investigate multi-factor authentication options.
+
+### **Are there any obstacles in the way?**
+- Need to balance strong security with a user-friendly authentication process.
+- Ensuring all security measures comply with regulations.
+
+---
