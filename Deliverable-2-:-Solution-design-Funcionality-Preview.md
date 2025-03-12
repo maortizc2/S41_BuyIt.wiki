@@ -1,3 +1,22 @@
+## Table of Contents  
+1. [Architecture & Data](#1-architecture--data)  
+   - [Deployment Diagram](#11-deployment-diagram)  
+   - [Component Diagram](#12-component-diagram)  
+   - [Data Model](#13-data-model)  
+2. [Mockups](#2-mockups)  
+3. [Repository](#3-repository)  
+   - [GitHub Repository](#31-github-repository)  
+   - [Requirements File (`requirements.txt`)](#32-requirements-file-requirementstxt)  
+   - [README File (`README.md`)](#33-readme-file-readmemd)  
+4. [Video](#4-video)  
+5. [Project Management](#5-project-management)  
+   - [Weekly Meetings](#51-weekly-meetings)  
+   - [Sprint Retrospective](#52-sprint-retrospective)  
+   - [Wiki Documentation](#53-wiki-documentation)  
+   - [Requirements & Task Tracking](#54-requirements--task-tracking)  
+
+---
+
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
