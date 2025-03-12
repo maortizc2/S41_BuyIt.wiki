@@ -16,7 +16,7 @@
 - [**Weekly 15:** 2025-05-08](#weekly-report-15---08052025)  
 
 ## Retrospective Meetings  
-- [**Retrospective 1**](#sprint-retrospective-1-week-4---20022025)  
+- [**Retrospective 1**](#retrospective-1-week-4---20022025)  
 - [**Retrospective 2**](#retrospective-2)  
 - [**Retrospective 3**](#retrospective-3)  
 - [**Retrospective 4**](#retrospective-4)  
@@ -76,7 +76,7 @@
 ---
 
 ## **Weekly Report 1 - 30/01/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**
 **What did you do last week?**
@@ -131,7 +131,7 @@
 
 
 ## **Weekly Report 2 - 06/02/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -185,7 +185,7 @@
 ---
 
 # **Weekly Report 3 - 13/02/2025**  
-🔗 **[Back to Index](#weekly-meetings)**   
+ **[Back to Index](#weekly-meetings)**   
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -239,7 +239,7 @@
 ---
 
 # **Weekly Report 4 - 20/02/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -293,7 +293,7 @@
 ---
 
 # **Weekly Report 5 - 27/02/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -347,7 +347,7 @@
 ---
 
 # **Weekly Report 6 - 06/03/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -401,7 +401,7 @@
 ---
 
 # **Weekly Report 7 - 13/03/2025**  
-🔗 **[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
@@ -460,14 +460,14 @@
 
 Here are the four Sprint Retrospectives distributed strategically based on the progress reflected in the Weekly Reports:
 
-1. **Sprint Retrospective 1** (Week 4 - Initial phase of the project)  
-2. **Sprint Retrospective 2** (Week 8 - Mid-development)  
-3. **Sprint Retrospective 3** (Week 12 - MVP in final testing)  
-4. **Sprint Retrospective 4** (Week 15 - Project completion)  
+1. **Retrospective 1** (Week 4 - Initial phase of the project)  
+2. **Retrospective 2** (Week 8 - Mid-development)  
+3. **Retrospective 3** (Week 12 - MVP in final testing)  
+4. **Retrospective 4** (Week 15 - Project completion)  
 
 ---
 
-## Sprint Retrospective 1 (Week 4 - 20/02/2025)
+## Retrospective 1 (Week 4 - 20/02/2025)
 [Back to Index](#retrospective-meetings)  
 
 ### What should we continue doing (best practices)?  
