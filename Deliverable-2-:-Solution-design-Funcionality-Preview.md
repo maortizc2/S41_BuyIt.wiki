@@ -38,6 +38,9 @@
 ### 3.2. Requirements File (`requirements.txt`)
 
 ### 3.3. README File (`README.md`)
+![image](https://github.com/user-attachments/assets/86bd1ef1-1f4a-42da-85ba-9d378d77e899)
+![image](https://github.com/user-attachments/assets/b2aa0f5d-e429-4d8d-94ad-757e225b0739)
+
 
 ---
 
