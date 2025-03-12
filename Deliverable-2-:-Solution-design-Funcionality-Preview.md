@@ -39,6 +39,7 @@
 
 ### 3.3. README File (`README.md`)
 ![image](https://github.com/user-attachments/assets/86bd1ef1-1f4a-42da-85ba-9d378d77e899)
+[README.md](https://github.com/maortizc2/BuyIt/blob/main/README.md)
 
 
 ---
