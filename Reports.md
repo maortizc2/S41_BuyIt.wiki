@@ -7,19 +7,19 @@
 - [**Weekly 6:** 2025-03-06](#weekly-report-6---06032025)  
 - [**Weekly 7:** 2025-03-13](#weekly-report-7---13032025)  
 - [**Weekly 8:** 2025-03-20](#weekly-report-8---20032025)  
-- **Weekly 9:** 2025-03-27 _(Pending)_  
-- **Weekly 10:** 2025-04-03 _(Pending)_  
-- **Weekly 11:** 2025-04-10 _(Pending)_  
-- **Weekly 12:** 2025-04-17 _(Pending)_  
-- **Weekly 13:** 2025-04-24 _(Pending)_  
-- **Weekly 14:** 2025-05-01 _(Pending)_  
-- **Weekly 15:** 2025-05-08 _(Pending)_  
+- [**Weekly 9:** 2025-03-27](#weekly-report-9---27032025)  
+- [**Weekly 10:** 2025-04-03](#weekly-report-10---03042025)  
+- [**Weekly 11:** 2025-04-10](#weekly-report-11---10042025)  
+- [**Weekly 12:** 2025-04-17](#weekly-report-12---17042025)  
+- [**Weekly 13:** 2025-04-24](#weekly-report-13---24042025)  
+- [**Weekly 14:** 2025-05-01](#weekly-report-14---01052025)  
+- [**Weekly 15:** 2025-05-08](#weekly-report-15---08052025)  
 
 ## Retrospective Meetings  
-- **Retrospective 1**  
-- **Retrospective 2**  
-- **Retrospective 3**  
-- **Retrospective 4**  
+- [**Retrospective 1**](#retrospective-1)  
+- [**Retrospective 2**](#retrospective-2)  
+- [**Retrospective 3**](#retrospective-3)  
+- [**Retrospective 4**](#retrospective-4)  
 
 ## Project Activities  
 - [**Team Members**](https://github.com/maortizc2/BuyIt/wiki#team-members)  
