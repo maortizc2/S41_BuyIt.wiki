@@ -126,7 +126,7 @@
 
 ---
 
-```md
+
 # 📝 Weekly Report 2 - 06/02/2025
 
 ## **Jose Alejandro Jimenez**
@@ -180,7 +180,7 @@
 
 ---
 
-```md
+
 # 📝 Weekly Report 3 - 13/02/2025
 
 ## **Jose Alejandro Jimenez**
