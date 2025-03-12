@@ -394,3 +394,110 @@
 - Ensuring all security measures comply with regulations.
 
 ---
+
+# 📝 Weekly Report 7 - 13/03/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Continued testing database queries for product retrieval.
+- Studied different approaches to structuring product comparison.
+- Analyzed methods for handling large datasets efficiently.
+
+### **What are you going to do this week?**
+- Begin defining a basic structure for product comparison logic.
+- Research caching mechanisms to speed up query performance.
+- Investigate potential issues with handling external data sources.
+
+### **Are there any obstacles in the way?**
+- Need to ensure that comparison logic does not slow down performance.
+- Determining how to manage frequent product updates efficiently.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Worked on refining the homepage layout with improved CSS.
+- Experimented with different visual elements to enhance user experience.
+- Researched how UX best practices can improve product browsing.
+
+### **What are you going to do this week?**
+- Continue working on the homepage design to improve clarity.
+- Test different visual layouts for the product display section.
+- Begin structuring a very basic navigation system.
+
+### **Are there any obstacles in the way?**
+- Ensuring that design remains flexible for future feature additions.
+- Need more insights on how users interact with online product comparisons.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Explored potential authentication methods for user accounts.
+- Researched how different platforms manage account verification.
+- Investigated best practices for encrypting sensitive user data.
+
+### **What are you going to do this week?**
+- Begin drafting the initial flow for user registration.
+- Research common security pitfalls in authentication systems.
+- Compare different approaches to handling password recovery.
+
+### **Are there any obstacles in the way?**
+- Need to balance security and ease of access.
+- Ensuring that authentication remains scalable as more users join.
+
+---
+
+
+# 📝 Weekly Report 8 - 20/03/2025
+
+## **Jose Alejandro Jimenez**
+### **What did you do last week?**
+- Defined a rough structure for product comparison logic.
+- Investigated search optimization techniques for faster results.
+- Explored how real-time product updates could be handled in the future.
+
+### **What are you going to do this week?**
+- Begin testing simple product search queries.
+- Research ways to integrate filters for better search results.
+- Continue refining the database structure for efficiency.
+
+### **Are there any obstacles in the way?**
+- Need more test data to validate search and filtering performance.
+- Ensuring search speed remains consistent as product volume increases.
+
+---
+
+## **Valentina Aguilar**
+### **What did you do last week?**
+- Refined the homepage structure with improved responsiveness.
+- Experimented with different layouts for displaying product information.
+- Researched UX elements that can enhance product browsing.
+
+### **What are you going to do this week?**
+- Start structuring a simple product listing page.
+- Look into interactive elements to improve product browsing.
+- Test different font sizes and color schemes for readability.
+
+### **Are there any obstacles in the way?**
+- Ensuring that UI remains clean and easy to navigate.
+- Finding a balance between aesthetics and fast load times.
+
+---
+
+## **Maria Alejandra Ortiz**
+### **What did you do last week?**
+- Drafted an initial flow for user registration.
+- Researched multi-factor authentication as a security option.
+- Studied how to prevent fraudulent registrations.
+
+### **What are you going to do this week?**
+- Refine the user registration flow based on security best practices.
+- Continue researching how platforms handle login persistence.
+- Investigate common security issues in e-commerce authentication.
+
+### **Are there any obstacles in the way?**
+- Need to ensure registration remains simple while being secure.
+- Balancing security features without complicating the user experience.
+
+---
