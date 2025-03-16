@@ -59,7 +59,7 @@
 ---
 
 ## 4. Video
-
+[Deliverable #2](https://youtu.be/RggZZvMjzek?si=swjC5JROVLkY8f8o)
 
 ---
 
