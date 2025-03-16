@@ -20,14 +20,24 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
+![Screenshot 2025-03-12 121922](https://github.com/user-attachments/assets/9201e407-663e-4eaf-a87e-f9d21a97ed3b)
 
 ### 1.2. Component Diagram
+![WhatsApp Image 2025-03-12 at 18 17 58](https://github.com/user-attachments/assets/61117b56-1d83-4968-ac4c-e63e608f288b)
+![WhatsApp Image 2025-03-12 at 18 17 29](https://github.com/user-attachments/assets/40cf2ab7-c3da-48e0-9c12-7d3418581a3f)
+![WhatsApp Image 2025-03-12 at 18 16 56](https://github.com/user-attachments/assets/ddf15d15-3cfd-44f9-967d-ab630aef9c63)
+
 
 ### 1.3. Data Model
+![WhatsApp Image 2025-03-13 at 14 38 45](https://github.com/user-attachments/assets/4dd05d91-5322-4048-9577-fcd0e9982c02)
 
 ---
 
 ## 2. Mockups
+![Screenshot 2025-03-16 153132](https://github.com/user-attachments/assets/c3e496d9-df6e-4624-8afb-33085a8b0ee1)
+![Screenshot 2025-03-16 153757](https://github.com/user-attachments/assets/58a4a4e0-b358-44da-ba90-fbf4fd3b05b9)
+
+
 
 ---
 
@@ -49,6 +59,7 @@
 ---
 
 ## 4. Video
+
 
 ---
 
