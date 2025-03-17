@@ -75,10 +75,14 @@
 
 ### 5.3. Class Assignments
 ![image](https://github.com/user-attachments/assets/0e62a878-1a0e-4892-ac61-dff05ed092e3)
-[Domain Model](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)
-[Elevator Pitch](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
-[High-level Diagram ](https://github.com/maortizc2/BuyIt/wiki/High%E2%80%90Level-Diagram)
-[Product Vision Board](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)
+
+* [Domain Model](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)
+
+* [Elevator Pitch](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
+
+* [High-level Diagram ](https://github.com/maortizc2/BuyIt/wiki/High%E2%80%90Level-Diagram)
+
+* [Product Vision Board](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)
 
 
 ### 5.4. Requirements & Task Tracking
