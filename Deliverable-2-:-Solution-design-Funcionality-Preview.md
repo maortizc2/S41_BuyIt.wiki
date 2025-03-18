@@ -6,6 +6,8 @@
 2. [Mockups](#2-mockups)  
 3. [Repository](#3-repository)  
    - [GitHub Repository](#31-github-repository)  
+![image](https://github.com/user-attachments/assets/ee633281-b74d-49ac-b6e3-828db2cc9049)
+
    - [Requirements File (`requirements.txt`)](#32-requirements-file-requirementstxt)  
    - [README File (`README.md`)](#33-readme-file-readmemd)  
 4. [Video](#4-video)  
