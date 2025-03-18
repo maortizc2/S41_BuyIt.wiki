@@ -6,8 +6,6 @@
 2. [Mockups](#2-mockups)  
 3. [Repository](#3-repository)  
    - [GitHub Repository](#31-github-repository)  
-![image](https://github.com/user-attachments/assets/ee633281-b74d-49ac-b6e3-828db2cc9049)
-
    - [Requirements File (`requirements.txt`)](#32-requirements-file-requirementstxt)  
    - [README File (`README.md`)](#33-readme-file-readmemd)  
 4. [Video](#4-video)  
@@ -49,6 +47,8 @@
 ![image](https://github.com/user-attachments/assets/a18d38d1-bcec-43f2-ae85-e1866a958007)
 ![image](https://github.com/user-attachments/assets/5cdd4e64-0e48-4fec-b937-8f4e3ac92a33)
 ![image](https://github.com/user-attachments/assets/dea5bffe-a0fb-4ce2-88bf-7cb33da4a295)
+![image](https://github.com/user-attachments/assets/13a6cc9e-cc75-4e2e-a21f-1e75b9d1f396)
+
 [BuyIt Repository](https://github.com/maortizc2/BuyIt/)
 
 ### 3.2. Requirements File (`requirements.txt`)
