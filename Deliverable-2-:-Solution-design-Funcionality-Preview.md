@@ -20,7 +20,7 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/9201e407-663e-4eaf-a87e-f9d21a97ed3b" width="1000">
 </p>
 
@@ -39,7 +39,7 @@
 ---
 
 ## 2. Mockups
-<p align="left">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/c3e496d9-df6e-4624-8afb-33085a8b0ee1" width="500">
   <img src="https://github.com/user-attachments/assets/58a4a4e0-b358-44da-ba90-fbf4fd3b05b9" width="500">
 </p>
