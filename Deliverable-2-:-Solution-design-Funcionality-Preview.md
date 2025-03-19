@@ -32,14 +32,14 @@
 </p>
 
 ### 1.3. Data Model
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/4dd05d91-5322-4048-9577-fcd0e9982c02" width="600">
 </p>
 
 ---
 
 ## 2. Mockups
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/c3e496d9-df6e-4624-8afb-33085a8b0ee1" width="500">
   <img src="https://github.com/user-attachments/assets/58a4a4e0-b358-44da-ba90-fbf4fd3b05b9" width="500">
 </p>
