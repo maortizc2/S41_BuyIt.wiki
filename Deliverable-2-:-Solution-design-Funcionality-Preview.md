@@ -23,7 +23,7 @@
 ![Screenshot 2025-03-12 121922](https://github.com/user-attachments/assets/9201e407-663e-4eaf-a87e-f9d21a97ed3b)
 
 ### 1.2. Component Diagram
-![WhatsApp Image 2025-03-12 at 18 17 58](https://github.com/user-attachments/assets/61117b56-1d83-4968-ac4c-e63e608f288b)
+![WhatsApp Image 2025-03-19 at 09 25 27](https://github.com/user-attachments/assets/dc51562c-00b2-485e-b6fb-db953097b89d)
 ![WhatsApp Image 2025-03-12 at 18 17 29](https://github.com/user-attachments/assets/40cf2ab7-c3da-48e0-9c12-7d3418581a3f)
 ![WhatsApp Image 2025-03-12 at 18 16 56](https://github.com/user-attachments/assets/ddf15d15-3cfd-44f9-967d-ab630aef9c63)
 
