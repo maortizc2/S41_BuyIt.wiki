@@ -456,10 +456,110 @@
 #  **Weekly Report 8 - 20/03/2025**  
  **[Back to Index](#weekly-meetings)**  
 
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Defined a rough structure for product comparison logic.  
+- Investigated search optimization techniques for faster results.  
+- Explored how real-time product updates could be handled in the future.  
+
+**What are you going to do this week?**  
+- Begin testing simple product search queries.  
+- Research ways to integrate filters for better search results.  
+- Continue refining the database structure for efficiency.  
+
+**Are there any obstacles in the way?**  
+- Need more test data to validate search and filtering performance.  
+- Ensuring search speed remains consistent as product volume increases.  
+
+---
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Refined the homepage structure with improved responsiveness.  
+- Experimented with different layouts for displaying product information.  
+- Researched UX elements that can enhance product browsing.  
+
+**What are you going to do this week?**  
+- Start structuring a simple product listing page.  
+- Look into interactive elements to improve product browsing.  
+- Test different font sizes and color schemes for readability.  
+
+**Are there any obstacles in the way?**  
+- Ensuring that UI remains clean and easy to navigate.  
+- Finding a balance between aesthetics and fast load times.  
+
+---
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Drafted an initial flow for user registration.  
+- Researched multi-factor authentication as a security option.  
+- Studied how to prevent fraudulent registrations.  
+
+**What are you going to do this week?**  
+- Refine the user registration flow based on security best practices.  
+- Continue researching how platforms handle login persistence.  
+- Investigate common security issues in e-commerce authentication.  
+
+**Are there any obstacles in the way?**  
+- Need to ensure registration remains simple while being secure.  
+- Balancing security features without complicating the user experience.  
+
+
 ---
 
 #  **Weekly Report 9 - 27/03/2025**  
  **[Back to Index](#weekly-meetings)**  
+
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Began testing simple product search queries.  
+- Researched ways to integrate filters for better search results.  
+- Continued refining the database structure for efficiency.  
+
+**What are you going to do this week?**  
+- Improve search efficiency by refining query logic.  
+- Study how e-commerce platforms handle search algorithms.  
+- Test product filtering functionalities.  
+
+**Are there any obstacles in the way?**  
+- Need additional product data for better search testing.  
+- Ensuring search performance remains fast with more data.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Started structuring a simple product listing page.  
+- Looked into interactive elements to improve product browsing.  
+- Tested different font sizes and color schemes for readability.  
+
+**What are you going to do this week?**  
+- Finalize the product listing page layout.  
+- Research hover effects and micro-interactions for UI.  
+- Improve mobile responsiveness.  
+
+**Are there any obstacles in the way?**  
+- Need more product entries to test UI performance.  
+- Ensuring responsiveness without compromising design.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Refined the user registration flow based on security best practices.  
+- Researched how platforms handle login persistence.  
+- Investigated common security issues in e-commerce authentication.  
+
+**What are you going to do this week?**  
+- Test a simple user registration prototype.  
+- Analyze encryption methods for handling user data.  
+- Research security protocols for login sessions.  
+
+**Are there any obstacles in the way?**  
+- Ensuring authentication remains simple and efficient.  
+- Balancing security with a smooth user experience.  
+
 
 ---  
 
@@ -522,6 +622,26 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 - Spending too much time on theoretical comparisons without moving forward.  
 - Overcomplicating the initial design before testing feasibility.  
 - Delaying UI/UX considerations until later stages.  
+
+---
+
+## Retrospective 2 (Week 8 - 20/03/2025)
+[Back to Index](#retrospective-meetings)  
+
+### What should we continue doing (best practices)?  
+- Using feedback loops to refine the platform iteratively.  
+- Testing the database structure early to avoid late-stage issues.  
+- Ensuring UI/UX remains simple and intuitive.  
+
+### What should we start doing (process improvements)?  
+- Focus more on performance optimization as data increases.  
+- Implement automated testing for key features.  
+- Begin working on security measures before integration.  
+
+### What should we stop doing (process problems and bottlenecks)?  
+- Procrastinating on integrating backend and frontend.  
+- Ignoring minor usability issues that could become major later.  
+- Pushing back discussions about user authentication security.  
 
 ---
 
