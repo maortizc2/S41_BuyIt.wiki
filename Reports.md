@@ -564,7 +564,57 @@
 ---  
 
 #  **Weekly Report 10 - 03/04/2025**  
- **[Back to Index](#weekly-meetings)**  
+**[Back to Index](#weekly-meetings)**  
+
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Refined the search query logic to reduce response time by optimizing filters and database queries.  
+- Conducted a comparative study on search algorithm strategies used by leading e-commerce platforms like Amazon and Shopify, focusing on relevance scoring and typo tolerance.  
+- Executed unit and integration tests for the product filtering system, checking compatibility across multiple categories and parameter combinations.  
+
+**What are you going to do this week?**  
+- Start integrating the advanced filtering system into the UI, ensuring seamless communication with the backend and a user-friendly layout.  
+- Dive deeper into AI-driven product recommendation models, especially those using collaborative filtering and NLP techniques.  
+- Experiment with various product sorting strategies (e.g., popularity, price, rating), and evaluate their impact on user experience and load times.  
+
+**Are there any obstacles in the way?**  
+- Limited understanding of AI pipelines and frameworks for implementing intelligent search recommendations; may require pairing or mentoring.  
+- Performance concerns with the filters when applied to large product datasets—optimizing for speed without sacrificing accuracy remains challenging.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Completed the final layout of the product listing page, focusing on visual hierarchy, accessibility, and alignment with design system components.  
+- Researched micro-interactions and hover effects used by modern retail platforms to improve user feedback and interaction flow.  
+- Enhanced mobile responsiveness using media queries and responsive grid layouts, ensuring fluid transitions across various screen sizes.  
+
+**What are you going to do this week?**  
+- Begin development of the interactive product detail page, including zoom-in previews, color selection, and related product suggestions.  
+- Analyze UI/UX case studies on user engagement strategies such as persistent carts, gamification, and scroll-based animations.  
+- Iterate on the homepage wireframes to enhance information flow, CTA visibility, and personalization elements like user-based product rows.  
+
+**Are there any obstacles in the way?**  
+- Maintaining visual and functional consistency across desktop and mobile breakpoints is proving more complex with new components.  
+- Still deciding the most performant and reusable approach to develop interactive components without compromising load speed.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Conducted hands-on testing with a functional user registration prototype, simulating both typical and edge-case input scenarios.  
+- Reviewed encryption libraries and selected a secure hashing algorithm (bcrypt) for storing user credentials.  
+- Studied secure login flows, focusing on session tokens, cookie management, and prevention of session hijacking.  
+
+**What are you going to do this week?**  
+- Implement session-based authentication using JSON Web Tokens (JWT) with proper expiration and renewal mechanisms.  
+- Research and compare multi-factor authentication (MFA) solutions, such as SMS-based OTP and authenticator apps.  
+- Develop a basic password recovery system involving email verification and token-based password reset.  
+
+**Are there any obstacles in the way?**  
+- Need to conduct more extensive security testing, particularly under conditions like concurrent logins and expired sessions.  
+- Balancing secure session handling with optimal performance and user experience is technically demanding and requires deeper backend expertise.  
+
 
 ---  
 
