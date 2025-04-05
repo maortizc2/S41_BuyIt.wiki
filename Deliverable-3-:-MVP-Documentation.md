@@ -35,11 +35,16 @@
 ---
 
 ## 2. Corporate Image
+### Logotype
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4001d820-4f51-4c6c-a747-1628b75333d5" width="500">
 </p>
-** Slogan **
+
+### Slogan
 - "BuyIt is what you always want but you didn't know it "
+
+### Main Interfaces
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6615c5cb-539f-42d3-a50c-b520c807d3bb" width="500">
