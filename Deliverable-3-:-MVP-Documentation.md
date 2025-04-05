@@ -13,4 +13,79 @@
    - [Weekly Meetings](#51-weekly-meetings)  
    - [Sprint Retrospective](#52-sprint-retrospective)  
    - [Class Assignments](#53-class-assignments)
-   - [Requirements & Task Tracking](#54-requirements--task-tracking)  
+6. [Sprint Review](#6-sprint-review)
+
+## 1. Architecture & Data
+
+### 1.1. Deployment Diagram
+<p align="left">
+  <img src="" width="1000">
+</p>
+
+### 1.2. Component Diagram
+<p align="left">
+  <img src="" width="400" >
+</p>
+
+### 1.3. Data Model
+<p align="left">
+  <img src="" width="600">
+</p>
+
+---
+
+## 2. Corporate Image
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4001d820-4f51-4c6c-a747-1628b75333d5" width="500">
+</p>
+**Slogan **
+- "BuyIt is what you always want but you didn't know it "
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6615c5cb-539f-42d3-a50c-b520c807d3bb" width="500">
+</p>
+
+
+---
+
+## 3. Repository
+
+* [BuyIt Repository](https://github.com/maortizc2/BuyIt/)
+<p align="center">
+
+* [Requirements.txt](https://github.com/maortizc2/BuyIt/blob/main/requirements.txt)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/bccd98f1-7cac-4b91-85a7-6d6a73eaa3fb" width="500">
+</p>
+
+* [README.md](https://github.com/maortizc2/BuyIt/blob/main/README.md)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/86bd1ef1-1f4a-42da-85ba-9d378d77e899" width="500">
+</p>
+
+---
+
+## 4. Video
+* [Deliverable #2](https://youtu.be/RggZZvMjzek?si=swjC5JROVLkY8f8o)
+
+---
+
+## 5. Project Management
+
+### 5.1. Baclock
+* [Backlog](https://github.com/users/maortizc2/projects/2/views/1)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/0d2ffd97-986f-4273-a98d-605c979d49f1" width="500">
+</p>
+
+### 5.2. Weekly Meetin
+* [Weekly 9 - Weekly 12](https://github.com/maortizc2/BuyIt/wiki/Reports)
+
+### 5.3. Retrospective
+* [Retrospective 3](https://github.com/maortizc2/BuyIt/wiki/Reports)
+
+
+## 6. Sprint Review
+[1. Pitch from a single team member.
+
+2. Demo of functionality by members, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
