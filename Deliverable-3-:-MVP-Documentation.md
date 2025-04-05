@@ -38,7 +38,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4001d820-4f51-4c6c-a747-1628b75333d5" width="500">
 </p>
-**Slogan **
+** Slogan **
 - "BuyIt is what you always want but you didn't know it "
 
 <p align="center">
