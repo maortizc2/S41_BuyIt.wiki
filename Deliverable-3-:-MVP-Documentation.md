@@ -29,7 +29,7 @@
 
 ### 1.3. Data Model
 <p align="left">
-  <img src="" width="600">
+  <img src="https://github.com/user-attachments/assets/4dd05d91-5322-4048-9577-fcd0e9982c02" width="600">
 </p>
 
 ---
