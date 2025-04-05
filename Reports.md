@@ -16,7 +16,7 @@
 - [**Weekly 15:** 2025-05-08](#weekly-report-15---08052025)  
 
 ## Retrospective Meetings  
-- [**Retrospective 1**](#retrospective-1-week-4---20022025)  
+- [**Retrospective 1**](#retrospective-1)  
 - [**Retrospective 2**](#retrospective-2)  
 - [**Retrospective 3**](#retrospective-3)  
 - [**Retrospective 4**](#retrospective-4)  
@@ -655,7 +655,7 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 
 ---
 
-## Retrospective 1 (Week 4 - 20/02/2025)
+## Retrospective 1
 [Back to Index](#retrospective-meetings)  
 
 ### What should we continue doing (best practices)?  
@@ -675,7 +675,7 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 
 ---
 
-## Retrospective 2 (Week 8 - 20/03/2025)
+## Retrospective 2
 [Back to Index](#retrospective-meetings)  
 
 ### What should we continue doing (best practices)?  
@@ -694,4 +694,25 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 - Pushing back discussions about user authentication security.  
 
 ---
+
+## Retrospective 3
+[Back to Index](#retrospective-meetings)  
+
+### What should we continue doing (best practices)?  
+- Prioritizing performance optimization to ensure scalability.  
+- Running security tests before deploying new features.  
+- Ensuring AI recommendations are improving user experience.  
+
+### What should we start doing (process improvements)?  
+- Conduct in-depth testing of all features before public access.  
+- Improve UI/UX responsiveness based on beta user feedback.  
+- Start preparing documentation for future scalability.  
+
+### What should we stop doing (process problems and bottlenecks)?  
+- Making last-minute UI changes without proper testing.  
+- Overloading the system with unnecessary initial AI processing.  
+- Delaying integration of the final security layers.  
+
+---
+
 
