@@ -1,1 +1,16 @@
-En esta sección ira la tabla de contenido de la entrega numero 4
+## Table of Contents  
+1. [Architecture & Data](#1-architecture--data)  
+   - [Deployment Diagram](#11-deployment-diagram)  
+   - [Component Diagram](#12-component-diagram)  
+   - [Data Model](#13-data-model)  
+2. [Corporate Image](#2-corporate-image)  
+3. [Repository](#3-repository)  
+   - [GitHub Repository](#31-github-repository)  
+   - [Requirements File (`requirements.txt`)](#32-requirements-file-requirementstxt)  
+   - [README File (`README.md`)](#33-readme-file-readmemd)  
+4. [Video](#4-video)  
+5. [Project Management](#5-project-management)  
+   - [Weekly Meetings](#51-weekly-meetings)  
+   - [Sprint Retrospective](#52-sprint-retrospective)  
+   - [Class Assignments](#53-class-assignments)
+   - [Requirements & Task Tracking](#54-requirements--task-tracking)  
