@@ -91,7 +91,7 @@
 
 
 ## 6. Sprint Review
-[1. Pitch from a single team member.
+* [Pitch from a single team member](https://github.com/maortizc2/BuyIt/wiki/Reports)
 Have you ever been unsure about which product to buy? With so many brands offering similar items but with different qualities and prices, it can be challenging to research and visit multiple websites to find the perfect product. We have the solution to a problem you didn't even know you had. Our website "buyit" aggregates products from various brands in one place, and thanks to its artificial intelligence, it helps you compare and choose the best available product.
 
 2. Demo of functionality by members, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
