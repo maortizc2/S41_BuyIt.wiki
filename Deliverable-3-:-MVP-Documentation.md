@@ -91,8 +91,11 @@
 
 
 ## 6. Sprint Review
-###Pitch from a single team member
+### Pitch from a single team member
 Have you ever been unsure about which product to buy? With so many brands offering similar items but with different qualities and prices, it can be challenging to research and visit multiple websites to find the perfect product. We have the solution to a problem you didn't even know you had. Our website "buyit" aggregates products from various brands in one place, and thanks to its artificial intelligence, it helps you compare and choose the best available product.
 
-* [Requirements developed for this Sprint](https://github.com/maortizc2/BuyIt/wiki/Reports)
-- 
+### Requirements developed for this Sprint
+* [AI-Driven Scraping](https://github.com/maortizc2/BuyIt/wiki/Reports)
+Artificial intelligence was used to automate the scraping of product data from external websites, thereby reducing manual time and effort and ensuring precise and continuously updated data. This function enables the system to access an online store and extract relevant information such as price, description, and images, which is then automatically integrated into the database.
+
+* [API Integration](https://github.com/maortizc2/BuyIt/wiki/Reports)
