@@ -24,7 +24,9 @@
 
 ### 1.2. Component Diagram
 <p align="left">
-  <img src="" width="400" >
+  <img src="" 
+![image](https://github.com/user-attachments/assets/37940705-9c83-4e49-bf57-2a844e7d7c50)
+ width="400" >
 </p>
 
 ### 1.3. Data Model
