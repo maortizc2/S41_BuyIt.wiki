@@ -24,7 +24,7 @@
 
 ### 1.2. Component Diagram
 <p align="left">
-  <img src=""  width="400" >
+  <img width="608" alt="Captura de pantalla 2025-04-06 a la(s) 4 28 20 p m" src="https://github.com/user-attachments/assets/45964972-64c8-4707-a78b-67238c0419c8" />
 </p>
 
 ### 1.3. Data Model
@@ -99,3 +99,8 @@ Have you ever been unsure about which product to buy? With so many brands offeri
 Artificial intelligence was used to automate the scraping of product data from external websites, thereby reducing manual time and effort and ensuring precise and continuously updated data. This function enables the system to access an online store and extract relevant information such as price, description, and images, which is then automatically integrated into the database.
 
 * [API Integration](https://github.com/maortizc2/BuyIt/wiki/Reports)
+Third-party APIs were integrated to facilitate the collection and updating of product data, which enables our system to communicate efficiently with other platforms, offering users real-time information and ensuring the quality of the data.
+
+* [Screen Adaptability](https://github.com/maortizc2/BuyIt/wiki/Reports)
+Our website has been optimized to work smoothly on both mobile and desktop devices, ensuring a consistent and intuitive user experience on any device and thereby increasing reach and user satisfaction.
+
