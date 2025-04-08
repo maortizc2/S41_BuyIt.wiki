@@ -19,7 +19,7 @@
 
 ### 1.1. Deployment Diagram
 <p align="left">
-  <img src="" width="1000">
+  <img src="https://github.com/user-attachments/assets/0888ac09-764f-47c3-b9cc-267b411c001d" width="1000">
 </p>
 
 ### 1.2. Component Diagram
