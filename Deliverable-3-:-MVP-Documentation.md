@@ -23,9 +23,8 @@
 </p>
 
 ### 1.2. Component Diagram
-<p align="left">
-  <img width="608" alt="Captura de pantalla 2025-04-06 a la(s) 4 28 20 p m" src="https://github.com/user-attachments/assets/45964972-64c8-4707-a78b-67238c0419c8" />
-</p>
+<img width="566" alt="Captura de pantalla 2025-04-21 a la(s) 10 11 37 a m" src="https://github.com/user-attachments/assets/103cd65c-7e74-437f-9900-1bae608658ec" />
+
 
 ### 1.3. Data Model
 <p align="left">
