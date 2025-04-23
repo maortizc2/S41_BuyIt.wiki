@@ -70,7 +70,7 @@
 ---
 
 ## 4. Video
-* [Deliverable #2](https://youtu.be/RggZZvMjzek?si=swjC5JROVLkY8f8o)
+* [Deliverable #3](https://youtu.be/3v_7jatv-_k?feature=shared)
 
 ---
 
