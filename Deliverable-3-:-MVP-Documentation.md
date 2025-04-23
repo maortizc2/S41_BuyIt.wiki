@@ -5,14 +5,11 @@
    - [Data Model](#13-data-model)  
 2. [Corporate Image](#2-corporate-image)  
 3. [Repository](#3-repository)  
-   - [GitHub Repository](#31-github-repository)  
-   - [Requirements File (`requirements.txt`)](#32-requirements-file-requirementstxt)  
-   - [README File (`README.md`)](#33-readme-file-readmemd)  
 4. [Video](#4-video)  
 5. [Project Management](#5-project-management)  
-   - [Weekly Meetings](#51-weekly-meetings)  
-   - [Sprint Retrospective](#52-sprint-retrospective)  
-   - [Class Assignments](#53-class-assignments)
+   - [Backlog](#51-backlog)  
+   - [Weekly Meeting](#52-weekly-meeting)  
+   - [Sprint Retrospective](#53-retrospective)
 6. [Sprint Review](#6-sprint-review)
 
 ## 1. Architecture & Data
@@ -76,13 +73,13 @@
 
 ## 5. Project Management
 
-### 5.1. Baclock
+### 5.1. Backlog
 * [Backlog](https://github.com/users/maortizc2/projects/2/views/1)
 <p align="left">
   <img src="https://github.com/user-attachments/assets/0d2ffd97-986f-4273-a98d-605c979d49f1" width="500">
 </p>
 
-### 5.2. Weekly Meetin
+### 5.2. Weekly Meeting
 * [Weekly 9 - Weekly 12](https://github.com/maortizc2/BuyIt/wiki/Reports)
 
 ### 5.3. Retrospective
