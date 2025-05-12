@@ -962,7 +962,7 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 
 ---
 
-## Retrospective 4 (Week 15 - 08/05/2025 - MVP Finalized)
+## Retrospective 4
 [Back to Index](#retrospective-meetings)  
 
 ### What should we continue doing (best practices)?  
