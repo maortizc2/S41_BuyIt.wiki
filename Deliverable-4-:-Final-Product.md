@@ -38,7 +38,13 @@
 ---
 
 ## 3. Usability Analysis
-
+ Comment / Observation |Possible improvement action| Improvement implementation (YES/NO)|
+|--------------|--------------|--------------|
+| The images do not match the product | Choose one of the pictures from the product’s source page | NO |
+| The comparisons are displayed in Markdown format. | Modify the text display format | YES |
+| There is no search option. | Add a search bar to the website | YES |
+| There is no review section | Create a review area on the website| YES |
+| It is possible to like the articles | Create a favorites section for your entrepreneur account. | YES |
 
 ---
 ## 4. Repository
@@ -79,5 +85,3 @@
 Have you ever been unsure about which product to buy? With so many brands offering similar items but with different qualities and prices, it can be challenging to research and visit multiple websites to find the perfect product. We have the solution to a problem you didn't even know you had. Our website "buyit" aggregates products from various brands in one place, and thanks to its artificial intelligence, it helps you compare and choose the best available product.
 
 ### Requirements developed for this Sprint
-
-
