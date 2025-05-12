@@ -564,84 +564,331 @@
 ---  
 
 #  **Weekly Report 10 - 03/04/2025**  
-**[Back to Index](#weekly-meetings)**  
+ **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
-- Refined the search query logic to reduce response time by optimizing filters and database queries.  
-- Conducted a comparative study on search algorithm strategies used by leading e-commerce platforms like Amazon and Shopify, focusing on relevance scoring and typo tolerance.  
-- Executed unit and integration tests for the product filtering system, checking compatibility across multiple categories and parameter combinations.  
+- Improved search efficiency by refining query logic.  
+- Studied how e-commerce platforms handle search algorithms.  
+- Tested product filtering functionalities.  
 
 **What are you going to do this week?**  
-- Start integrating the advanced filtering system into the UI, ensuring seamless communication with the backend and a user-friendly layout.  
-- Dive deeper into AI-driven product recommendation models, especially those using collaborative filtering and NLP techniques.  
-- Experiment with various product sorting strategies (e.g., popularity, price, rating), and evaluate their impact on user experience and load times.  
+- Begin integrating product filtering into the UI.  
+- Research AI-driven search recommendations.  
+- Test different sorting mechanisms.  
 
 **Are there any obstacles in the way?**  
-- Limited understanding of AI pipelines and frameworks for implementing intelligent search recommendations; may require pairing or mentoring.  
-- Performance concerns with the filters when applied to large product datasets—optimizing for speed without sacrificing accuracy remains challenging.  
+- Need AI integration knowledge for search recommendations.  
+- Ensuring filters remain fast and intuitive.  
 
 ---  
 
 ### **Valentina Aguilar**  
 **What did you do last week?**  
-- Completed the final layout of the product listing page, focusing on visual hierarchy, accessibility, and alignment with design system components.  
-- Researched micro-interactions and hover effects used by modern retail platforms to improve user feedback and interaction flow.  
-- Enhanced mobile responsiveness using media queries and responsive grid layouts, ensuring fluid transitions across various screen sizes.  
+- Finalized the product listing page layout.  
+- Researched hover effects and micro-interactions for UI.  
+- Improved mobile responsiveness.  
 
 **What are you going to do this week?**  
-- Begin development of the interactive product detail page, including zoom-in previews, color selection, and related product suggestions.  
-- Analyze UI/UX case studies on user engagement strategies such as persistent carts, gamification, and scroll-based animations.  
-- Iterate on the homepage wireframes to enhance information flow, CTA visibility, and personalization elements like user-based product rows.  
+- Work on implementing an interactive product detail page.  
+- Explore how e-commerce sites enhance user engagement.  
+- Continue refining the homepage structure.  
 
 **Are there any obstacles in the way?**  
-- Maintaining visual and functional consistency across desktop and mobile breakpoints is proving more complex with new components.  
-- Still deciding the most performant and reusable approach to develop interactive components without compromising load speed.  
+- Ensuring consistency between UI elements.  
+- Finding the best approach for interactive elements.  
 
 ---  
 
 ### **Maria Alejandra Ortiz**  
 **What did you do last week?**  
-- Conducted hands-on testing with a functional user registration prototype, simulating both typical and edge-case input scenarios.  
-- Reviewed encryption libraries and selected a secure hashing algorithm (bcrypt) for storing user credentials.  
-- Studied secure login flows, focusing on session tokens, cookie management, and prevention of session hijacking.  
+- Tested a simple user registration prototype.  
+- Analyzed encryption methods for handling user data.  
+- Researched security protocols for login sessions.  
 
 **What are you going to do this week?**  
-- Implement session-based authentication using JSON Web Tokens (JWT) with proper expiration and renewal mechanisms.  
-- Research and compare multi-factor authentication (MFA) solutions, such as SMS-based OTP and authenticator apps.  
-- Develop a basic password recovery system involving email verification and token-based password reset.  
+- Implement a session-based authentication system.  
+- Research multi-factor authentication options.  
+- Work on a simple password recovery mechanism.  
 
 **Are there any obstacles in the way?**  
-- Need to conduct more extensive security testing, particularly under conditions like concurrent logins and expired sessions.  
-- Balancing secure session handling with optimal performance and user experience is technically demanding and requires deeper backend expertise.  
-
+- Need more testing for authentication security.  
+- Ensuring session handling is efficient.  
 
 ---  
 
 #  **Weekly Report 11 - 10/04/2025**  
  **[Back to Index](#weekly-meetings)**  
 
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Began integrating product filtering into the UI.  
+- Researched AI-driven search recommendations.  
+- Tested different sorting mechanisms.  
+
+**What are you going to do this week?**  
+- Optimize search functionality with AI recommendations.  
+- Study real-time data fetching for search updates.  
+- Continue refining sorting and filtering logic.  
+
+**Are there any obstacles in the way?**  
+- Need proper AI model selection for recommendations.  
+- Ensuring real-time search remains efficient.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Worked on implementing an interactive product detail page.  
+- Explored how e-commerce sites enhance user engagement.  
+- Continued refining the homepage structure.  
+
+**What are you going to do this week?**  
+- Test different layouts for the product detail page.  
+- Research UI animations for better user engagement.  
+- Work on refining the overall color scheme and typography.  
+
+**Are there any obstacles in the way?**  
+- Ensuring animations do not affect page speed.  
+- Balancing engagement with usability.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Implemented a session-based authentication system.  
+- Researched multi-factor authentication options.  
+- Worked on a simple password recovery mechanism.  
+
+**What are you going to do this week?**  
+- Finalize and test authentication workflows.  
+- Research user roles and permissions for admin control.  
+- Continue refining login persistence logic.  
+
+**Are there any obstacles in the way?**  
+- Ensuring smooth user authentication flow.  
+- Balancing security with user convenience.  
+
 ---  
 
 #  **Weekly Report 12 - 17/04/2025**  
  **[Back to Index](#weekly-meetings)**  
 
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Optimized search functionality with AI recommendations.  
+- Studied real-time data fetching for search updates.  
+- Continued refining sorting and filtering logic.  
+
+**What are you going to do this week?**  
+- Integrate search functionalities into the UI.  
+- Test real-time search performance with more data.  
+- Work on fine-tuning the AI recommendations.  
+
+**Are there any obstacles in the way?**  
+- Need more test cases for AI performance.  
+- Ensuring search remains intuitive for users.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Tested different layouts for the product detail page.  
+- Researched UI animations for better user engagement.  
+- Worked on refining the overall color scheme and typography.  
+
+**What are you going to do this week?**  
+- Implement UI refinements based on user feedback.  
+- Finalize the mobile version of the site.  
+- Test UI interactions on different devices.  
+
+**Are there any obstacles in the way?**  
+- Ensuring cross-device compatibility.  
+- Keeping animations lightweight.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Finalized and tested authentication workflows.  
+- Researched user roles and permissions for admin control.  
+- Continued refining login persistence logic.  
+
+**What are you going to do this week?**  
+- Implement basic user role functionality.  
+- Test login security for vulnerabilities.  
+- Finalize the authentication system.  
+
+**Are there any obstacles in the way?**  
+- Ensuring authentication is scalable.  
+- Balancing security and flexibility.  
+
 ---
+
 
 #  **Weekly Report 13 - 24/04/2025**  
  **[Back to Index](#weekly-meetings)**  
 
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Integrated search functionalities into the UI.  
+- Tested real-time search performance with more data.  
+- Fine-tuned AI recommendations for product suggestions.  
+
+**What are you going to do this week?**  
+- Conduct stress testing on the search system.  
+- Ensure filtering options work across different product categories.  
+- Finalize database indexing for faster queries.  
+
+**Are there any obstacles in the way?**  
+- Handling large datasets efficiently.  
+- Ensuring AI recommendations remain relevant with evolving data.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Implemented UI refinements based on user feedback.  
+- Finalized the mobile version of the site.  
+- Tested UI interactions on different devices.  
+
+**What are you going to do this week?**  
+- Conduct usability testing with real users.  
+- Finalize product listing and detail page styles.  
+- Ensure design consistency across all pages.  
+
+**Are there any obstacles in the way?**  
+- Adjusting minor UI issues based on user feedback.  
+- Ensuring responsiveness across all devices.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Implemented basic user role functionality.  
+- Tested login security for vulnerabilities.  
+- Finalized the authentication system.  
+
+**What are you going to do this week?**  
+- Conduct security audits on user authentication.  
+- Ensure password recovery and session management work correctly.  
+- Finalize terms of service and privacy policies.  
+
+**Are there any obstacles in the way?**  
+- Addressing minor security fixes before launch.  
+- Ensuring compliance with data protection regulations.  
+
 ---
 
 #  **Weekly Report 14 - 01/05/2025**  
- **[Back to Index](#weekly-meetings)**   
+ **[Back to Index](#weekly-meetings)**  
+
+ ### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Conducted stress testing on the search system.  
+- Ensured filtering options work across different product categories.  
+- Finalized database indexing for faster queries.  
+
+**What are you going to do this week?**  
+- Optimize server performance for handling multiple users.  
+- Test AI-driven recommendations with larger datasets.  
+- Prepare technical documentation for the platform.  
+
+**Are there any obstacles in the way?**  
+- Ensuring the platform remains stable under high traffic.  
+- Fine-tuning AI recommendations for better accuracy.  
+
+---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Conducted usability testing with real users.  
+- Finalized product listing and detail page styles.  
+- Ensured design consistency across all pages.  
+
+**What are you going to do this week?**  
+- Implement final UI improvements based on testing.  
+- Ensure accessibility compliance for all users.  
+- Work on marketing visuals for the launch.  
+
+**Are there any obstacles in the way?**  
+- Addressing final UI adjustments before public release.  
+- Ensuring a smooth user experience for new visitors.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Conducted security audits on user authentication.  
+- Ensured password recovery and session management work correctly.  
+- Finalized terms of service and privacy policies.  
+
+**What are you going to do this week?**  
+- Perform penetration testing to identify potential vulnerabilities.  
+- Work on setting up legal disclaimers and data protection measures.  
+- Ensure compliance with international e-commerce laws.  
+
+**Are there any obstacles in the way?**  
+- Finalizing legal documentation before launch.  
+- Addressing any last-minute security concerns.  
+
+
 
 ---
 
-#  **Weekly Report 15 - 08/05/2025**  
- **[Back to Index](#weekly-meetings)**   
+#  **Weekly Report 15 - 08/05/2025 (Final MVP Week)**  
+ **[Back to Index](#weekly-meetings)**  
+
+### **Jose Alejandro Jimenez**  
+**What did you do last week?**  
+- Optimized server performance for handling multiple users.  
+- Tested AI-driven recommendations with larger datasets.  
+- Prepared technical documentation for the platform.  
+
+**What are you going to do this week?**  
+- Conduct final stability tests before public release.  
+- Ensure that API integrations function smoothly.  
+- Oversee deployment and monitor initial user activity.  
+
+**Are there any obstacles in the way?**  
+- Ensuring a smooth transition from development to production.  
+- Addressing any unforeseen technical issues post-launch.  
 
 ---  
+
+### **Valentina Aguilar**  
+**What did you do last week?**  
+- Implemented final UI improvements based on testing.  
+- Ensured accessibility compliance for all users.  
+- Worked on marketing visuals for the launch.  
+
+**What are you going to do this week?**  
+- Finalize marketing materials and landing pages.  
+- Oversee user onboarding experience.  
+- Monitor user feedback and prepare for iterative improvements.  
+
+**Are there any obstacles in the way?**  
+- Ensuring a strong first impression for new users.  
+- Addressing any UI/UX concerns reported post-launch.  
+
+---  
+
+### **Maria Alejandra Ortiz**  
+**What did you do last week?**  
+- Performed penetration testing to identify potential vulnerabilities.  
+- Worked on setting up legal disclaimers and data protection measures.  
+- Ensured compliance with international e-commerce laws.  
+
+**What are you going to do this week?**  
+- Monitor security logs and user authentication flows.  
+- Address any immediate security threats.  
+- Work on continuous compliance updates as required.  
+
+**Are there any obstacles in the way?**  
+- Ensuring that security remains intact as user traffic increases.  
+- Keeping up with legal requirements and compliance updates.  
+
+---
 ---
 ---
 # Sprint Retrospectives
@@ -714,5 +961,26 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 - Delaying integration of the final security layers.  
 
 ---
+
+## Retrospective 4 (Week 15 - 08/05/2025 - MVP Finalized)
+[Back to Index](#retrospective-meetings)  
+
+### What should we continue doing (best practices)?  
+- Maintaining a structured workflow with well-documented tasks.  
+- Using user feedback to refine and improve features.  
+- Keeping security as a priority to protect user data.  
+
+### What should we start doing (process improvements)?  
+- Establish a post-launch support plan for users.  
+- Implement a continuous improvement strategy for AI recommendations.  
+- Plan future iterations and expansions of the platform.  
+
+### What should we stop doing (process problems and bottlenecks)?  
+- Relying too much on manual testing—automate more processes.  
+- Leaving documentation updates for the last minute.  
+- Delaying feedback-driven changes that could enhance user retention.  
+
+---
+
 
 
