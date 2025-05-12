@@ -1,1 +1,83 @@
-improvement and documentation
+## Table of Contents  
+1. [Ptoject Requirements](#1-project-requirements)   
+2. [System Design](#2-system-design)  
+   - [Deployment View](#21-deployment-view)  
+   - [Implementation View](#22-implementation-view)  
+   - [Data Model](#23-data-model)
+3. [Usability Analysis](#3-usability-analysis)
+4. [Repository](#4-repository)
+5. [Video](#6-video)  
+6. [Project Management](#6-project-management)  
+   - [Backlog](#61-backlog)  
+   - [Weekly Meetings](#62-weekly-meetings)  
+   - [Sprint Retrospective](#63-retrospective)
+7. [Sprint Review](#7-sprint-review)
+
+
+
+## 1. Project Requirements
+
+---
+
+## 2. System Design
+
+### 2.1. Deployment View
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/0888ac09-764f-47c3-b9cc-267b411c001d" width="1000">
+</p>
+
+### 2.2. Implementation View
+<img width="566" alt="Captura de pantalla 2025-04-21 a la(s) 10 11 37 a m" src="https://github.com/user-attachments/assets/103cd65c-7e74-437f-9900-1bae608658ec" />
+
+
+### 2.3. Data Model
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/4dd05d91-5322-4048-9577-fcd0e9982c02" width="600">
+</p>
+
+---
+
+## 3. Usability Analysis
+
+
+---
+## 4. Repository
+
+* [BuyIt Repository](https://github.com/maortizc2/BuyIt/)
+<p align="center">
+
+
+* [README.md](https://github.com/maortizc2/BuyIt/blob/main/README.md)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/86bd1ef1-1f4a-42da-85ba-9d378d77e899" width="500">
+</p>
+
+---
+
+## 5. Video
+* [Deliverable #3](https://youtu.be/3v_7jatv-_k?feature=shared)
+
+---
+
+## 6. Project Management
+
+### 6.1. Backlog
+* [Backlog](https://github.com/users/maortizc2/projects/2/views/1)
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/0d2ffd97-986f-4273-a98d-605c979d49f1" width="500">
+</p>
+
+### 6.2. Weekly Meetings
+* [Weekly 13 - Weekly 17](https://github.com/maortizc2/BuyIt/wiki/Reports)
+
+### 6.3. Retrospective
+* [Retrospective 4](https://github.com/maortizc2/BuyIt/wiki/Reports)
+
+
+## 7. Sprint Review
+### Pitch from a single team member
+Have you ever been unsure about which product to buy? With so many brands offering similar items but with different qualities and prices, it can be challenging to research and visit multiple websites to find the perfect product. We have the solution to a problem you didn't even know you had. Our website "buyit" aggregates products from various brands in one place, and thanks to its artificial intelligence, it helps you compare and choose the best available product.
+
+### Requirements developed for this Sprint
+
+
