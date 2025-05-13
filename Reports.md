@@ -836,7 +836,7 @@
 
 ---
 
-#  **Weekly Report 15 - 08/05/2025 (Final MVP Week)**  
+#  **Weekly Report 15 - 08/05/2025**  
  **[Back to Index](#weekly-meetings)**  
 
 ### **Jose Alejandro Jimenez**  
@@ -887,6 +887,140 @@
 **Are there any obstacles in the way?**  
 - Ensuring that security remains intact as user traffic increases.  
 - Keeping up with legal requirements and compliance updates.  
+
+---
+
+# **Weekly Report 16 - 12/05/2025**
+
+**[Back to Index](#weekly-meetings)**
+
+### **Jose Alejandro Jimenez**
+
+**What did you do last week?**
+
+* Conducted final stability tests before public release.
+* Verified smooth API integrations.
+* Oversaw platform deployment and monitored early user activity.
+
+**What are you going to do this week?**
+
+* Analyze performance logs to identify bottlenecks.
+* Begin planning for scalability improvements.
+* Collect data on AI recommendation performance post-launch.
+
+**Are there any obstacles in the way?**
+
+* Handling spikes in traffic during peak hours.
+* Adjusting AI models based on real-world user behavior.
+
+---
+
+### **Valentina Aguilar**
+
+**What did you do last week?**
+
+* Finalized all launch marketing materials and landing pages.
+* Oversaw the onboarding experience for first-time users.
+* Gathered early UI/UX feedback from real users.
+
+**What are you going to do this week?**
+
+* Prioritize and apply fixes based on user feedback.
+* Optimize onboarding flow to reduce bounce rate.
+* Work on visual consistency across newly added sections.
+
+**Are there any obstacles in the way?**
+
+* Resolving feedback without compromising the initial design vision.
+* Managing requests for new features that weren’t in MVP scope.
+
+---
+
+### **Maria Alejandra Ortiz**
+
+**What did you do last week?**
+
+* Monitored authentication flows and reviewed security logs.
+* Responded to minor vulnerabilities reported by testers.
+* Finalized and published legal documentation on the platform.
+
+**What are you going to do this week?**
+
+* Start developing a GDPR compliance checklist.
+* Analyze session behavior to detect anomalies.
+* Review user data handling processes for compliance.
+
+**Are there any obstacles in the way?**
+
+* Ensuring compliance as new features are introduced.
+* Automating parts of the monitoring and logging processes.
+
+---
+
+# **Weekly Report 17 - 13/05/2025**
+
+**[Back to Index](#weekly-meetings)**
+
+### **Jose Alejandro Jimenez**
+
+**What did you do last week?**
+
+* Analyzed performance logs and flagged slow query areas.
+* Drafted a plan for server-side scaling.
+* Collected post-launch metrics on AI recommendation effectiveness.
+
+**What are you going to do this week?**
+
+* Start implementing backend optimizations for scalability.
+* Retrain AI models using updated usage data.
+* Collaborate on expanding scraping capacity for more brands.
+
+**Are there any obstacles in the way?**
+
+* Balancing optimization work without interrupting live services.
+* Maintaining recommendation relevance as catalog grows.
+
+---
+
+### **Valentina Aguilar**
+
+**What did you do last week?**
+
+* Applied priority UI fixes based on user feedback.
+* Improved onboarding flow with visual and textual cues.
+* Aligned style guides across homepage and product pages.
+
+**What are you going to do this week?**
+
+* Begin work on a new help center interface for users.
+* Refine wishlist UI and product interaction animations.
+* Continue A/B testing layout variations for better engagement.
+
+**Are there any obstacles in the way?**
+
+* Ensuring UI changes remain lightweight for performance.
+* Handling conflicting user preferences in feedback data.
+
+---
+
+### **Maria Alejandra Ortiz**
+
+**What did you do last week?**
+
+* Created a GDPR compliance checklist draft.
+* Audited session and login behavior for anomalies.
+* Reviewed data storage and encryption practices.
+
+**What are you going to do this week?**
+
+* Begin automating key parts of compliance monitoring.
+* Coordinate with dev team on secure data flow for new scraping sources.
+* Research cookie consent management tools.
+
+**Are there any obstacles in the way?**
+
+* Implementing compliance without disrupting UX.
+* Aligning technical practices with evolving legal standards.
 
 ---
 ---
@@ -981,6 +1115,7 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 - Delaying feedback-driven changes that could enhance user retention.  
 
 ---
+
 
 
 
