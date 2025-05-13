@@ -14,13 +14,17 @@
 - [**Weekly 13:** 2025-04-24](#weekly-report-13---24042025)  
 - [**Weekly 14:** 2025-05-01](#weekly-report-14---01052025)  
 - [**Weekly 15:** 2025-05-08](#weekly-report-15---08052025)  
+- [**Weekly 16:** 2025-05-12](#weekly-report-16---12052025)  
+- [**Weekly 17:** 2025-05-19](#weekly-report-17---19052025)  
 
+---
 ## Retrospective Meetings  
 - [**Retrospective 1**](#retrospective-1)  
 - [**Retrospective 2**](#retrospective-2)  
 - [**Retrospective 3**](#retrospective-3)  
 - [**Retrospective 4**](#retrospective-4)  
-
+- [**Retrospective 5**](#retrospective-5)  
+---
 ## Project Activities  
 - [**Team Members**](https://github.com/maortizc2/BuyIt/wiki#team-members)  
 - [**Product Vision Board**](https://github.com/maortizc2/BuyIt/wiki/Product-Vision-Board)  
@@ -28,11 +32,12 @@
 - [**Elevator Pitch**](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
 - [**High-Level Diagram**](https://github.com/maortizc2/BuyIt/wiki/High%E2%80%90Level-Diagram)
 - **UI Kit Activity**  
-
+---
 ## Document Templates  
 - [**Weekly Meetings Template**](#weekly-meeting-template)  
 - [**Retrospective Template**](#retrospective-template)  
-
+---
+---
 ---
  Weekly Meeting Template  
  **Jose Alejandro Jimenez**  
@@ -1113,6 +1118,27 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 - Relying too much on manual testing—automate more processes.  
 - Leaving documentation updates for the last minute.  
 - Delaying feedback-driven changes that could enhance user retention.  
+
+---
+
+## Retrospective 5
+[Back to Index](#retrospective-meetings)
+
+### What should we continue doing (best practices)?  
+- Monitorear activamente el comportamiento del sistema en producción.  
+- Recopilar y aplicar feedback real de los usuarios.  
+- Priorizar la seguridad y el cumplimiento legal desde el inicio de cada feature.  
+- Mantener reuniones semanales bien documentadas para continuidad del equipo.  
+
+### What should we start doing (process improvements)?  
+- Automatizar más pruebas y procesos de monitoreo post-lanzamiento.  
+- Incorporar un sistema de análisis de comportamiento para mejorar UX con datos.  
+- Establecer un proceso formal para evaluar y planificar futuras expansiones de scraping.  
+
+### What should we stop doing (process problems and bottlenecks)?  
+- Depender exclusivamente de métricas superficiales sin interpretar contexto de usuario.  
+- Introducir cambios visuales sin validarlos primero mediante pruebas A/B.  
+- Postergar decisiones de escalabilidad hasta que surjan problemas críticos.  
 
 ---
 
