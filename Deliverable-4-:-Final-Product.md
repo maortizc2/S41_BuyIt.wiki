@@ -78,10 +78,31 @@
 
 ### 6.3. Retrospective
 * [Retrospective 4](https://github.com/maortizc2/BuyIt/wiki/Reports)
+* [Retrospective 5](https://github.com/maortizc2/BuyIt/wiki/Reports)
 
-
+---
 ## 7. Sprint Review
+
 ### Pitch from a single team member
-Have you ever been unsure about which product to buy? With so many brands offering similar items but with different qualities and prices, it can be challenging to research and visit multiple websites to find the perfect product. We have the solution to a problem you didn't even know you had. Our website "buyit" aggregates products from various brands in one place, and thanks to its artificial intelligence, it helps you compare and choose the best available product.
+
+As a student and developer, I often find it overwhelming to compare products from different online stores. Each brand has its own website, layout, and pricing — and going through all of them just to find one good option can take forever. That’s why we built **BuyIt**. Our platform brings together fashion products from multiple Colombian brands into a single place, making it easier for users to compare prices, styles, and features. We also use AI to help people discover products they might not have considered. It’s fast, responsive, and focused on giving users the closest thing to a smart shopping assistant — without actually selling anything.
 
 ### Requirements developed for this Sprint
+
+| Feature / Requirement                          | Description                                                                 |
+|------------------------------------------------|-----------------------------------------------------------------------------|
+| Real-time product aggregation                  | We implemented web scraping to pull live data from national fashion websites. |
+| Search and filter system                       | Users can search for products and apply filters like brand, price, and size. |
+| Product comparison engine                      | The platform allows comparing multiple products side-by-side.               |
+| AI-based recommendation system                 | We trained a basic AI model to suggest relevant alternatives to users.      |
+| Mobile-responsive interface                    | The layout adapts well to both desktop and mobile screens.                  |
+| User account creation with OAuth               | Users can register or log in using Google or Facebook securely.             |
+| Wishlist and favorites                         | Registered users can save their favorite products for later.                |
+| Entrepreneur product panel                     | We created a space where small businesses can upload and promote their items. |
+| Security and compliance                        | We wrote and added the privacy policy, terms of service, and ensured GDPR alignment. |
+| Post-launch feedback loop                      | We used real user feedback (from classmates and chats) to refine the UI and fix bugs. |
+
+---
+
+This sprint helped us finalize and polish the MVP, test the system in real conditions, and focus on performance, user onboarding, and AI recommendations. While we faced some challenges with security and filtering speed, we addressed most of them before the public release. We also started thinking ahead — about scalability, better AI models, and even post-launch improvements. Overall, I feel proud of how far we’ve come and what we achieved together as a team.
+
