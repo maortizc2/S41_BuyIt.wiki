@@ -31,7 +31,7 @@
 - [**Domain Model**](https://github.com/maortizc2/BuyIt/wiki/Domain-Model)  
 - [**Elevator Pitch**](https://github.com/maortizc2/BuyIt/wiki/Elevator--Pitch)
 - [**High-Level Diagram**](https://github.com/maortizc2/BuyIt/wiki/High%E2%80%90Level-Diagram)
-- **UI Kit Activity**  
+- **UI Kit Activity**
 ---
 ## Document Templates  
 - [**Weekly Meetings Template**](#weekly-meeting-template)  
@@ -1034,10 +1034,11 @@
 
 Here are the four Sprint Retrospectives distributed strategically based on the progress reflected in the Weekly Reports:
 
-1. **Retrospective 1** (Week 4 - Initial phase of the project)  
-2. **Retrospective 2** (Week 8 - Mid-development)  
-3. **Retrospective 3** (Week 12 - MVP in final testing)  
-4. **Retrospective 4** (Week 15 - Project completion)  
+1. **Retrospective 1**   
+2. **Retrospective 2**   
+3. **Retrospective 3**  
+4. **Retrospective 4**  
+5. **Retrospective 5**  
 
 ---
 
