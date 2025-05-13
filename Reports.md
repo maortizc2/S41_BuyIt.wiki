@@ -15,7 +15,7 @@
 - [**Weekly 14:** 2025-05-01](#weekly-report-14---01052025)  
 - [**Weekly 15:** 2025-05-08](#weekly-report-15---08052025)  
 - [**Weekly 16:** 2025-05-12](#weekly-report-16---12052025)  
-- [**Weekly 17:** 2025-05-19](#weekly-report-17---19052025)  
+- [**Weekly 17:** 2025-05-19](#weekly-report-17---13052025)  
 
 ---
 ## Retrospective Meetings  
