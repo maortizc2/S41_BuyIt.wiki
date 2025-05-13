@@ -627,7 +627,7 @@
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
-- Began integrating product filtering into the UI.  
+- Began integrating product filtering.  
 - Researched AI-driven search recommendations.  
 - Tested different sorting mechanisms.  
 
@@ -686,7 +686,7 @@
 - Continued refining sorting and filtering logic.  
 
 **What are you going to do this week?**  
-- Integrate search functionalities into the UI.  
+- Integrate search functionalities.  
 - Test real-time search performance with more data.  
 - Work on fine-tuning the AI recommendations.  
 
@@ -736,7 +736,7 @@
 
 ### **Jose Alejandro Jimenez**  
 **What did you do last week?**  
-- Integrated search functionalities into the UI.  
+- Integrated search functionalities.  
 - Tested real-time search performance with more data.  
 - Fine-tuned AI recommendations for product suggestions.  
 
@@ -794,8 +794,7 @@
 - Ensured filtering options work across different product categories.  
 - Finalized database indexing for faster queries.  
 
-**What are you going to do this week?**  
-- Optimize server performance for handling multiple users.  
+**What are you going to do this week?**    
 - Test AI-driven recommendations with larger datasets.  
 - Prepare technical documentation for the platform.  
 
@@ -848,11 +847,11 @@
 **What did you do last week?**  
 - Optimized server performance for handling multiple users.  
 - Tested AI-driven recommendations with larger datasets.  
-- Prepared technical documentation for the platform.  
+- Prepared technical documentation and wiki for the platform.  
 
 **What are you going to do this week?**  
 - Conduct final stability tests before public release.  
-- Ensure that API integrations function smoothly.  
+- Ensure that API integrations can be posible.  
 - Oversee deployment and monitor initial user activity.  
 
 **Are there any obstacles in the way?**  
@@ -904,7 +903,7 @@
 **What did you do last week?**
 
 * Conducted final stability tests before public release.
-* Verified smooth API integrations.
+* Verified posibility to smooth API integrations.
 * Oversaw platform deployment and monitored early user activity.
 
 **What are you going to do this week?**
@@ -976,7 +975,7 @@
 
 **What are you going to do this week?**
 
-* Start implementing backend optimizations for scalability.
+* Start implementing backend optimizations for search.
 * Retrain AI models using updated usage data.
 * Collaborate on expanding scraping capacity for more brands.
 
@@ -1125,24 +1124,22 @@ Here are the four Sprint Retrospectives distributed strategically based on the p
 ## Retrospective 5
 [Back to Index](#retrospective-meetings)
 
-### What should we continue doing (best practices)?  
-- Monitorear activamente el comportamiento del sistema en producción.  
-- Recopilar y aplicar feedback real de los usuarios.  
-- Priorizar la seguridad y el cumplimiento legal desde el inicio de cada feature.  
-- Mantener reuniones semanales bien documentadas para continuidad del equipo.  
+### What should we continue doing (best practices)?
+- Actively monitoring system performance in production.  
+- Gathering and applying real user feedback.  
+- Prioritizing security and legal compliance from the start of each feature.  
+- Maintaining weekly meetings with clear documentation for continuity.
 
-### What should we start doing (process improvements)?  
-- Automatizar más pruebas y procesos de monitoreo post-lanzamiento.  
-- Incorporar un sistema de análisis de comportamiento para mejorar UX con datos.  
-- Establecer un proceso formal para evaluar y planificar futuras expansiones de scraping.  
+### What should we start doing (process improvements)?
+- Automating more tests and post-launch monitoring processes.  
+- Implementing behavior analytics to improve UX based on data.  
+- Establishing a formal process for expanding brand scraping coverage.
 
-### What should we stop doing (process problems and bottlenecks)?  
-- Depender exclusivamente de métricas superficiales sin interpretar contexto de usuario.  
-- Introducir cambios visuales sin validarlos primero mediante pruebas A/B.  
-- Postergar decisiones de escalabilidad hasta que surjan problemas críticos.  
+### What should we stop doing (process problems and bottlenecks)?
+- Relying solely on surface-level metrics without deeper user context.  
+- Making UI. 
+- Delaying scalability planning until performance issues arise.
 
 ---
-
-
-
-
+---
+---
