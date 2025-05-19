@@ -19,15 +19,26 @@
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|------------------------|--------|
-|User Registration       |Allow users to create accounts                          |                        |        |
-|Entrepreneur Registration|Allow entrepreneurs to register and upload product information. |                        |        |
-|Product Browsing        |Users can browse products from multiple brands|                        |        |
-|Product Comparison      |Users can compare products side-by-side, to make the best decision|                        |        |
-|Search and Filtering    |Users can filter products by price, brand, size, color, etc, with AI|                        |        |
-|AI-Driven Scraping      |Implement AI to scrape product data from external websites|                        |        |
-|AI-Costomer Support.    |Ensure the platform is easy to use for everyone|        |       |
-|Product Datasets.       |Integrate a datasets for product to manage the comparison efficiently|      |     |  
-|API Integration.        |Integrate with third-party APIs for data scraping.| | |
+|User Registration       |Allow users to create accounts  | yes   |  1   |
+|Entrepreneur Registration|Allow entrepreneurs to register and upload product information. | no   |        |
+|Product Browsing        |Users can browse products from multiple brands|  yes    |    2    |
+|Product Comparison      |Users can compare products side-by-side, to make the best decision|  yes    |    3    |
+|Search and Filtering    |Users can filter products by price, brand, size, color, etc, with AI|  yes   |   2     |
+|AI-Driven Scraping      |Implement AI to scrape product data from external websites|  yes     |   3     |
+|AI-Costomer Support     |Ensure the platform is easy to use for everyone|  yes      |   4    |
+|Product Datasets        |Integrate a datasets for product to manage the comparison efficiently|  yes    |  1   |  
+|API Integration         |Integrate with third-party APIs for data scraping.| yes | 3 |
+|Favorite Products       |Allow users to save favorite products in this website| yes |  2 |
+|Product Details Page    |Display detailed information for each product| yes  | 4 |
+|Desing                  |The webpage will be interactive and intuitive| yes | 4 |
+|Experince               |Interact with this page will be as going to a real shopping mall| yes  | 4 |
+|Product recomentacion   |This website will recommed products based on the user favorite products| no | |
+|Language                |Support multiple languages (e.g., Spanish, English)| no  | |
+|Screen                  |This webpage is usefull in mobile and desktop| yes | |
+|User Reviews            |Allow users to leave reviews for products| yes  | 4 |
+|Redirect                |The webpage will redirect the user to the buying page of the product| yes  | 1 |
+|Autentication Profile   |The webpage will autenticated accounts by a phone number| no | |
+|Save Account            |After closed the page, the account is going to be save and always open| yes | 1 |    
 
 ---
 
