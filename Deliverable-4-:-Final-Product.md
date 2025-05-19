@@ -19,7 +19,7 @@
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|------------------------|--------|
-|                        |                          |                        |        |
+|User Registration       |                          |                        |        |
 |                        |                          |                        |        |
 |                        |                          |                        |        |
 |                        |                          |                        |        |
