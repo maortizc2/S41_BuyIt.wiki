@@ -17,6 +17,15 @@
 
 ## 1. Project Requirements
 
+| Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
+|------------------------|--------------------------|------------------------|--------|
+|                        |                          |                        |        |
+|                        |                          |                        |        |
+|                        |                          |                        |        |
+|                        |                          |                        |        |
+|                        |                          |                        |        |
+|                        |                          |                        |        |
+
 ---
 
 ## 2. System Design
