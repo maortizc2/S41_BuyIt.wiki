@@ -19,8 +19,8 @@
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|------------------------|--------|
-|User Registration       |                          |                        |        |
-|Entrepreneur Registration                        |                          |                        |        |
+|User Registration       |Allow users to create accounts                          |                        |        |
+|Entrepreneur Registration |Allow entrepreneurs to register and upload product information. |                        |        |
 |                        |                          |                        |        |
 |                        |                          |                        |        |
 |                        |                          |                        |        |
