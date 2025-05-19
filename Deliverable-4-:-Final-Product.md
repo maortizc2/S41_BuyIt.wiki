@@ -20,11 +20,14 @@
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|--------------------------|------------------------|--------|
 |User Registration       |Allow users to create accounts                          |                        |        |
-|Entrepreneur Registration |Allow entrepreneurs to register and upload product information. |                        |        |
-|                        |                          |                        |        |
-|                        |                          |                        |        |
-|                        |                          |                        |        |
-|                        |                          |                        |        |
+|Entrepreneur Registration|Allow entrepreneurs to register and upload product information. |                        |        |
+|Product Browsing        |Users can browse products from multiple brands|                        |        |
+|Product Comparison      |Users can compare products side-by-side, to make the best decision|                        |        |
+|Search and Filtering    |Users can filter products by price, brand, size, color, etc, with AI|                        |        |
+|AI-Driven Scraping      |Implement AI to scrape product data from external websites|                        |        |
+|AI-Costomer Support.    |Ensure the platform is easy to use for everyone|        |       |
+|Product Datasets.       |Integrate a datasets for product to manage the comparison efficiently|      |     |  
+|API Integration.        |Integrate with third-party APIs for data scraping.| | |
 
 ---
 
